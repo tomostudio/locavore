@@ -409,7 +409,15 @@ const ReservationGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 cabins, a backstage tour with the chefs and breakfast the next
                 morning at the Canteen restaurant. Full NXT Experience is priced
                 at IDR 5,500,000++ for one or IDR 8,000,000++ for two. With only
-                three cabins available, it books out well ahead.
+                three cabins available, it books out well ahead. Planning a stay
+                over the holidays? See our guide to{" "}
+                <FancyLink
+                  destination="/nxt/blog/christmas-new-year-guide"
+                  className="underline hover:opacity-60 transition-opacity"
+                >
+                  Christmas and New Year at Locavore NXT
+                </FancyLink>
+                .
               </P>
 
               <Figure
