@@ -23,8 +23,11 @@ import { HUB_HREF, guideByHref, nextLiveGuide } from "@/helpers/nxt/guides";
 const CURRENT_HREF = "/nxt/blog/tasting-menu-guide";
 // Dates live in helpers/nxt/guides.js so the hub, the sitemap lastmod and the
 // Article schema can't drift apart.
-const { published: PUBLISH_DATE, updated: UPDATED_DATE } =
-  guideByHref(CURRENT_HREF);
+const {
+  published: PUBLISH_DATE,
+  updated: UPDATED_DATE,
+  readTime: READ_TIME,
+} = guideByHref(CURRENT_HREF);
 
 // Article hero — feeds the OG / Article-schema image and the in-body figure.
 const HERO_ALT =
@@ -156,6 +159,9 @@ const TastingMenuGuide = ({ homeAPI, settingAPI, footerAPI }) => {
           baseUrl={baseUrl}
           snackBar={snackBar}
           setSnackBar={setSnackBar}
+          readTime={READ_TIME}
+          updated={UPDATED_DATE}
+          categoryHref={HUB_HREF}
         />
 
         <section className="mt-10 w-full h-full">

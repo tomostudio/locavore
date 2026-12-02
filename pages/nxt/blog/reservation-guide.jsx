@@ -22,8 +22,11 @@ import { HUB_HREF, guideByHref, nextLiveGuide } from "@/helpers/nxt/guides";
 const CURRENT_HREF = "/nxt/blog/reservation-guide";
 // Dates live in helpers/nxt/guides.js so the hub, the sitemap lastmod and the
 // Article schema can't drift apart.
-const { published: PUBLISH_DATE, updated: UPDATED_DATE } =
-  guideByHref(CURRENT_HREF);
+const {
+  published: PUBLISH_DATE,
+  updated: UPDATED_DATE,
+  readTime: READ_TIME,
+} = guideByHref(CURRENT_HREF);
 
 // Article hero — feeds the OG / Article-schema image and the in-body hero.
 const HERO_ALT = "The dining room at Locavore NXT in Lodtunduh, Ubud";
@@ -165,6 +168,9 @@ const ReservationGuide = ({ homeAPI, settingAPI, footerAPI }) => {
           baseUrl={baseUrl}
           snackBar={snackBar}
           setSnackBar={setSnackBar}
+          readTime={READ_TIME}
+          updated={UPDATED_DATE}
+          categoryHref={HUB_HREF}
         />
 
         {/* Body */}
