@@ -162,6 +162,7 @@ const TastingMenuGuide = ({ homeAPI, settingAPI, footerAPI }) => {
           readTime={READ_TIME}
           updated={UPDATED_DATE}
           categoryHref={HUB_HREF}
+          fullDate
         />
 
         <section className="mt-10 w-full h-full">

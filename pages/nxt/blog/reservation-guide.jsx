@@ -171,6 +171,7 @@ const ReservationGuide = ({ homeAPI, settingAPI, footerAPI }) => {
           readTime={READ_TIME}
           updated={UPDATED_DATE}
           categoryHref={HUB_HREF}
+          fullDate
         />
 
         {/* Body */}

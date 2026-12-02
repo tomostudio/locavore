@@ -14,11 +14,13 @@ import { useMediaQuery } from '@/helpers/functional/checkMedia'
 import { Button, Snackbar, Tooltip } from '@mui/material'
 import { toPlainText } from '@/helpers/functional/toPlainText'
 
-// "YYYY-MM-DD" → "Month YYYY". Parsed from the string, not through Date, so
-// the server and the browser render the same text whatever their time zone.
-const monthYearFromIso = (iso) => {
-  const [year, month] = String(iso).split('-')
-  return `${checkMonth(Number(month) - 1)} ${year}`
+// "YYYY-MM-DD" → "2 December 2026", or "December 2026" without the day.
+// Parsed from the string, not through Date, so the server and the browser
+// render the same text whatever their time zone.
+const formatIsoDate = (iso, withDay) => {
+  const [year, month, day] = String(iso).slice(0, 10).split('-')
+  const monthYear = `${checkMonth(Number(month) - 1)} ${year}`
+  return withDay ? `${Number(day)} ${monthYear}` : monthYear
 }
 
 export default function OpeningArticle({
@@ -30,19 +32,20 @@ export default function OpeningArticle({
   // Optional, for articles outside the Sanity editorial (the NXT blog).
   // Leave them out and the header renders as before.
   readTime, // e.g. "5 min", shown as "5 min read"
-  updated, // "YYYY-MM-DD"; shown when its month differs from article.date
+  updated, // "YYYY-MM-DD"; shown when it reads differently from article.date
   categoryHref, // where the category pill links; default: editorial search
+  fullDate = false, // show "2 December 2026"; needs article.date as YYYY-MM-DD
 }) {
   const appContext = useAppContext()
   const router = useRouter()
 
-  const publishedLabel = `${checkMonth(
-    new Date(article.date).getMonth(),
-  )} ${new Date(article.date).getFullYear()}`
-  const updatedLabel =
-    updated && monthYearFromIso(updated) !== publishedLabel
-      ? `Updated ${monthYearFromIso(updated)}`
-      : null
+  const publishedLabel = fullDate
+    ? formatIsoDate(article.date, true)
+    : `${checkMonth(new Date(article.date).getMonth())} ${new Date(
+        article.date,
+      ).getFullYear()}`
+  const updatedText = updated ? formatIsoDate(updated, fullDate) : null
+  const showUpdated = updatedText && updatedText !== publishedLabel
 
   const serializers = {
     // hardBreak: (props) => <br />,
@@ -196,8 +199,17 @@ export default function OpeningArticle({
           {/* Social Media */}
           <div className="w-full max-md:mt-7 flex max-md:flex-row-reverse justify-between">
             <span className="ml-4 max-md:m-0 font-serif italic font-bold">
-              {publishedLabel}
-              {updatedLabel && ` · ${updatedLabel}`}
+              {fullDate ? (
+                <time dateTime={article.date}>{publishedLabel}</time>
+              ) : (
+                publishedLabel
+              )}
+              {showUpdated && (
+                <>
+                  {' · Updated '}
+                  <time dateTime={updated}>{updatedText}</time>
+                </>
+              )}
               {readTime && ` · ${readTime} read`}
             </span>
             {showShare ? (
