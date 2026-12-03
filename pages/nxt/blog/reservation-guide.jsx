@@ -415,7 +415,7 @@ const ReservationGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 includes dinner, a night in one of three onsite Wood Room
                 cabins, a backstage tour with the chefs and breakfast the next
                 morning at the Canteen restaurant. Full NXT Experience is priced
-                at IDR 5,500,000++ for one or IDR 8,000,000++ for two. With only
+                at IDR 5,550,000++ for one or IDR 8,100,000++ for two. With only
                 three cabins available, it books out well ahead. Planning a stay
                 over the holidays? See our guide to{" "}
                 <FancyLink

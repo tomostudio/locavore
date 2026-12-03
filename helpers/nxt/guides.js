@@ -12,12 +12,12 @@ export const NXT_GUIDES = [
   // Seasonal: first in the list for December so it leads the hub grid. After
   // the holidays, move it down and refresh the copy for next year (same URL).
   {
-    title: 'Christmas Dinner in Bali: Christmas & New Year at Locavore NXT',
+    title: 'Christmas & New Year at Locavore NXT in Ubud, Bali',
     description:
-      'Christmas lunch and dinner, the New Year’s Eve fireworks, and a night at The Wood Rooms over the holidays.',
+      'Christmas lunch and dinner at Locavore NXT, and a night at The Wood Rooms over the holidays.',
     href: '/nxt/blog/christmas-new-year-guide',
     category: 'Occasions',
-    readTime: '5 min',
+    readTime: '4 min',
     thumbnail: '/guides/nxt-aerial.webp',
     published: '2026-12-02',
     updated: '2026-12-02',
@@ -32,7 +32,7 @@ export const NXT_GUIDES = [
     readTime: '5 min',
     thumbnail: '/guides/nxt-dining-room.webp',
     published: '2026-09-08',
-    updated: '2026-09-08',
+    updated: '2026-12-04',
     live: true,
   },
   {
@@ -44,7 +44,7 @@ export const NXT_GUIDES = [
     readTime: '6 min',
     thumbnail: '/guides/whole-banana-tree.webp',
     published: '2026-09-08',
-    updated: '2026-09-08',
+    updated: '2026-12-04',
     live: true,
   },
   {

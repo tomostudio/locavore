@@ -29,9 +29,13 @@ const {
   readTime: READ_TIME,
 } = guideByHref(CURRENT_HREF);
 
-const TITLE = "Christmas Dinner in Bali: Christmas & New Year at Locavore NXT";
+// Alexa's title is the page heading, the card title and the Article headline.
+// The Google title (SEO_TITLE) carries the main keyword, "Christmas dinner in
+// Bali", which Alexa's title doesn't.
+const TITLE = "Christmas & New Year at Locavore NXT in Ubud, Bali";
+const SEO_TITLE = "Christmas Dinner in Bali & New Year at Locavore NXT";
 const DESCRIPTION =
-  "Christmas dinner in Bali at Locavore NXT: open for lunch and dinner on 24, 25 and 31 December and 1 January, with fireworks on New Year's Eve.";
+  "Christmas dinner in Bali at Locavore NXT in Ubud: open for lunch and dinner on 24, 25 and 31 December and 1 January, with a night at The Wood Rooms.";
 
 // Article hero — feeds the OG / Article-schema image and the in-body figure.
 // The aerial is 1600×900, not the 1600×1067 the other guides use.
@@ -42,15 +46,7 @@ const HERO_WIDTH = 1600;
 const HERO_HEIGHT = 900;
 
 const BOOKING_URL =
-  "https://revasi.net/restaurants/locavorenxt/availability?utm_source=website&utm_medium=referral&utm_campaign=christmas-dinner-in-bali-christmas-new-year-at-locavore-nxt";
-
-// Copy still to be confirmed with Alexa (DEV-99). It renders highlighted so it
-// can't be missed in review. Before this goes live, search this file for
-// "ALEXA": no usage may remain. Keep unconfirmed facts out of FAQS, TITLE and
-// DESCRIPTION, which feed the structured data and search snippets.
-const Tbc = ({ children }) => (
-  <mark className="bg-yellow-200 px-1 rounded">[ALEXA: {children}]</mark>
-);
+  "https://revasi.net/restaurants/locavorenxt/availability?utm_source=website&utm_medium=referral&utm_campaign=christmas-new-year-at-locavore-nxt-in-ubud-bali";
 
 const FAQS = [
   {
@@ -59,14 +55,9 @@ const FAQS = [
       "Yes. Locavore NXT is open for lunch and dinner on Christmas Day, and also on Christmas Eve, New Year's Eve and New Year's Day. The holidays are Bali's busiest season, so book as soon as your plans are set.",
   },
   {
-    question: "Are the New Year's Eve fireworks included at Locavore NXT?",
-    answer:
-      "Yes. The fireworks celebration on New Year's Eve is included for every dinner guest, at no extra cost.",
-  },
-  {
     question: "Can you stay overnight at Locavore NXT over Christmas or New Year?",
     answer:
-      "Yes, at The Wood Rooms, our three cabins on site. They are booked as part of the Full NXT Experience: dinner at Locavore NXT, a night in a cabin, a backstage tour with the chefs and breakfast the next morning at the Canteen. It is IDR 5,500,000++ for one guest or IDR 8,000,000++ for two.",
+      "Yes, at The Wood Rooms, our on-site cabins are located at a reforested area. They are booked as part of the Full NXT Experience, with lunch/dinner at Locavore NXT, an overnight stay, a backstage tour with the chefs and breakfast the next morning at the Canteen with a menu by Chefs Eelke or Ray. It is IDR 5,550,000++ for one guest or IDR 8,100,000++ for two.",
   },
   {
     question: "Can Locavore NXT cater for dietary needs over the holidays?",
@@ -151,7 +142,7 @@ const ChristmasNewYearGuide = ({ homeAPI, settingAPI, footerAPI }) => {
   return (
     <Layout>
       <SEO
-        title={TITLE}
+        title={SEO_TITLE}
         pagelink={router.pathname}
         type="article"
         image={{
@@ -199,12 +190,12 @@ const ChristmasNewYearGuide = ({ homeAPI, settingAPI, footerAPI }) => {
               </p>
               {/* Answer-first lede: carries the main keyword */}
               <P className="text-xl sm:text-2xl leading-snug font-serif">
-                For Christmas dinner in Bali, Locavore NXT in Lodtunduh, Ubud is
-                open for lunch and dinner on Christmas Eve, Christmas Day, New
-                Year’s Eve and New Year’s Day. On New Year’s Eve, every dinner
-                guest stays for our fireworks celebration. And if you’d rather
-                not travel home after, our three cabins at The Wood Rooms let
-                you spend the night on site.
+                Looking for Christmas dinner in Bali or a New Year celebration?
+                Locavore NXT, in Lodtunduh just south of Ubud, is open for lunch
+                and dinner on Christmas Eve, Christmas Day, New Year’s Eve and
+                New Year’s Day. And if you’d rather not travel back afterwards,
+                one of the three cabins at The Wood Rooms lets you stay the
+                night on-site.
               </P>
 
               <Figure
@@ -227,24 +218,17 @@ const ChristmasNewYearGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 </span>
                 <ul className="mt-5 flex flex-col gap-3 text-[1.0625rem] leading-relaxed">
                   <li>
-                    <strong>Open:</strong> lunch and dinner on Thursday 24
-                    December, Friday 25 December, Thursday 31 December and
-                    Friday 1 January.
+                    <strong>Open:</strong> lunch (starting at 12:00) and dinner
+                    (starting at 17:30) on 24th to 25th December and 31st
+                    December to 1st January 2027.
                   </li>
                   <li>
-                    <strong>The menu:</strong>{" "}
-                    <Tbc>
-                      festive menu over the holidays, or The Source 2.0 at IDR
-                      2,250,000++ per person?
-                    </Tbc>
-                  </li>
-                  <li>
-                    <strong>New Year’s Eve:</strong> a fireworks celebration,
-                    included for every dinner guest.
+                    <strong>The menu:</strong> Locavore NXT serves The Source
+                    2.0 tasting menu at IDR 2,250,000++ per person.
                   </li>
                   <li>
                     <strong>Stay the night:</strong> the Full NXT Experience at
-                    The Wood Rooms, IDR 5,500,000++ for one or IDR 8,000,000++
+                    The Wood Rooms, IDR 5,550,000++ for one or IDR 8,100,000++
                     for two.
                   </li>
                   <li>
@@ -258,32 +242,26 @@ const ChristmasNewYearGuide = ({ homeAPI, settingAPI, footerAPI }) => {
               <H2>Is Locavore NXT open over Christmas and New Year?</H2>
               <P>
                 Yes. We’re open on Christmas Eve, Christmas Day, New Year’s Eve
-                and New Year’s Day, for both lunch and dinner. This year
-                Christmas Eve and New Year’s Eve fall on a Thursday, and
-                Christmas Day and New Year’s Day on a Friday.
+                and New Year’s Day, for both lunch and dinner.
               </P>
               <P className="mt-4">
                 Lunch seatings start at 12:00 and dinner seatings from 17:30.
-                The booking page shows the times on each date. The holidays are
-                Bali’s busiest season, so book as soon as your plans are set.
+                The booking page shows the available times on each date. The
+                holidays are Bali’s busiest season, so we recommend booking as
+                soon as your plans are set.
               </P>
 
-              <H2>Christmas dinner in Bali: what’s on the menu at NXT?</H2>
+              <H2>Christmas dinner in Bali: what’s on the menu at Locavore NXT?</H2>
               <P>
-                <Tbc>
-                  Is there a festive menu over Christmas and New Year, or do we
-                  serve The Source 2.0? If festive: its name, number of courses,
-                  price, and on which dates it runs.
-                </Tbc>
+                Our current tasting menu, The Source 2.0, is 13 courses at IDR
+                2,250,000++ per person, with optional Creative Beverage Pairings
+                starting from IDR 750,000++.
               </P>
               <P className="mt-4">
-                Our current tasting menu, The Source 2.0, is 14 courses at IDR
-                2,250,000++ per person, with optional Creative Beverage Pairings
-                from IDR 750,000++. Everything on it grows in Indonesia: no
-                imports, no dairy, no wheat and little animal protein. Everyone
-                at the table eats the same menu, and it takes about three to
-                three and a half hours, so Christmas dinner here is the whole
-                evening.
+                The menu is made with Indonesian ingredients only, with no
+                imports, no dairy, no wheat and using little animal protein. The
+                whole tasting menu experience takes about three to three and a
+                half hours.
               </P>
               <P className="mt-4">
                 For the full picture of courses, pairings and price, see our{" "}
@@ -297,50 +275,36 @@ const ChristmasNewYearGuide = ({ homeAPI, settingAPI, footerAPI }) => {
               <P>
                 Yes. Lunch runs from Thursday to Saturday, so there is a lunch
                 service on Christmas Eve and Christmas Day, and again on New
-                Year’s Eve and New Year’s Day. Lunch seatings run from 12:00 to
-                13:30.
-              </P>
-              <P className="mt-4">
-                On a normal day, lunch and dinner serve the same tasting menu,
-                and lunch takes just as long. Plan on a long Christmas lunch and
-                a quiet evening after.
+                Year’s Eve and New Year’s Day. Lunch seatings open from 12:00 to
+                13:30. Lunch and dinner serve the same tasting menu, with the
+                same duration length.
               </P>
 
-              <H2>Can you stay the night at The Wood Rooms?</H2>
+              <H2>Can you stay the night at The Wood Rooms during Christmas?</H2>
               <P>
-                Yes. The Wood Rooms are our three cabins on site, next to the
+                Yes. The Wood Rooms are our three cabins on-site, next to the
                 restaurant, in a small wild, wooded area we created with a
-                reforestry foundation. You book them as part of the{" "}
-                <strong>Full NXT Experience</strong>: dinner at Locavore NXT, a
-                night in one of the cabins, a backstage tour with the chefs,
-                and breakfast the next morning at the Canteen.
+                reforestation foundation. You book them as part of the{" "}
+                <strong>Full NXT Experience</strong>: lunch/dinner at Locavore
+                NXT, a night in one of the cabins, a backstage tour with the
+                chefs and breakfast the next morning at the Canteen restaurant
+                with a special menu by Chefs Eelke or Ray.
               </P>
               <P className="mt-4">
-                The Full NXT Experience is IDR 5,500,000++ for one guest or IDR
-                8,000,000++ for two. With only three cabins, the holiday nights
-                go first. A cabin after New Year’s Eve dinner means no drive
-                home after the fireworks.
+                The Full NXT Experience is IDR 5,550,000++ for one guest or IDR
+                8,100,000++ for two. With only three cabins available, you can
+                book ahead to be sure of the availability.
               </P>
               <P className="mt-4">
-                Read more about{" "}
                 <InlineLink destination="/nxt/features/the-wood-rooms">
-                  The Wood Rooms
+                  Read more about The Wood Rooms
                 </InlineLink>
                 .
               </P>
 
-              <H2>What happens on New Year’s Eve at Locavore NXT?</H2>
-              <P>
-                New Year’s Eve at NXT is a long dinner with a fireworks
-                celebration, and the fireworks are included for every dinner
-                guest. It’s a seated dinner rather than a party.
-              </P>
-              <P className="mt-4">
-                <Tbc>
-                  What time are the fireworks, and where do guests watch them?
-                  Anything else special about the evening?
-                </Tbc>
-              </P>
+              {/* No New Year's Eve fireworks section for now: Alexa left it
+                  out, and we've asked her whether to add it (DEV-99). The
+                  earlier version is in commit 74836cf. */}
 
               <H2>How do you book Christmas or New Year at Locavore NXT?</H2>
               <P>
@@ -380,7 +344,7 @@ const ChristmasNewYearGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                   destination={BOOKING_URL}
                   className="w-fit p-4 text-d-small uppercase text-black font-default tracking-widest transition-all ease-linear hover:bg-black hover:text-white border border-black rounded-xl"
                 >
-                  Book Christmas or New Year at Locavore NXT
+                  Book your experience at Locavore NXT
                 </FancyLink>
               </div>
 
