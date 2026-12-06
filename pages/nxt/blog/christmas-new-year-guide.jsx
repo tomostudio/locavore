@@ -57,7 +57,7 @@ const FAQS = [
   {
     question: "Can you stay overnight at Locavore NXT over Christmas or New Year?",
     answer:
-      "Yes, at The Wood Rooms, our on-site cabins are located at a reforested area. They are booked as part of the Full NXT Experience, with lunch/dinner at Locavore NXT, an overnight stay, a backstage tour with the chefs and breakfast the next morning at the Canteen with a menu by Chefs Eelke or Ray. It is IDR 5,550,000++ for one guest or IDR 8,100,000++ for two.",
+      "Yes, at The Wood Rooms, our on-site cabins are located at a reforested area. They are booked as part of the Full NXT Experience, with dinner at Locavore NXT, an overnight stay, a backstage tour with the chefs and breakfast the next morning at the Canteen with a menu by Chefs Eelke or Ray. It is IDR 5,550,000++ for one guest or IDR 8,100,000++ for two.",
   },
   {
     question: "Can Locavore NXT cater for dietary needs over the holidays?",
@@ -285,10 +285,10 @@ const ChristmasNewYearGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 Yes. The Wood Rooms are our three cabins on-site, next to the
                 restaurant, in a small wild, wooded area we created with a
                 reforestation foundation. You book them as part of the{" "}
-                <strong>Full NXT Experience</strong>: lunch/dinner at Locavore
-                NXT, a night in one of the cabins, a backstage tour with the
-                chefs and breakfast the next morning at the Canteen restaurant
-                with a special menu by Chefs Eelke or Ray.
+                <strong>Full NXT Experience</strong>: dinner at Locavore NXT, a
+                night in one of the cabins, a backstage tour with the chefs and
+                breakfast the next morning at the Canteen restaurant with a
+                special menu by Chefs Eelke or Ray.
               </P>
               <P className="mt-4">
                 The Full NXT Experience is IDR 5,550,000++ for one guest or IDR
@@ -301,10 +301,6 @@ const ChristmasNewYearGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 </InlineLink>
                 .
               </P>
-
-              {/* No New Year's Eve fireworks section for now: Alexa left it
-                  out, and we've asked her whether to add it (DEV-99). The
-                  earlier version is in commit 74836cf. */}
 
               <H2>How do you book Christmas or New Year at Locavore NXT?</H2>
               <P>
