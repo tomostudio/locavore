@@ -227,9 +227,11 @@ const ChristmasNewYearGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                     2.0 tasting menu at IDR 2,250,000++ per person.
                   </li>
                   <li>
-                    <strong>Stay the night:</strong> the Full NXT Experience at
-                    The Wood Rooms, IDR 5,550,000++ for one or IDR 8,100,000++
-                    for two.
+                    <strong>Stay the night:</strong> the Full NXT Experience
+                    includes the tasting menu at dinner, a night in one of the
+                    cabins at The Wood Rooms, a backstage tour with the chefs
+                    and breakfast at the Canteen the next morning. IDR
+                    5,550,000++ for one or IDR 8,100,000++ for two.
                   </li>
                   <li>
                     <strong>Booking:</strong> online, with a credit card to
