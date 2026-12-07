@@ -52,7 +52,7 @@ const FAQS = [
   {
     question: "Is Locavore NXT open on Christmas Day?",
     answer:
-      "Yes. Locavore NXT is open for lunch and dinner on Christmas Day, and also on Christmas Eve, New Year's Eve and New Year's Day. The holidays are Bali's busiest season, so book as soon as your plans are set.",
+      "Yes. Locavore NXT is open for lunch and dinner on Christmas Day, and also on Christmas Eve, New Year's Eve and New Year's Day. Lunch seatings run from 12:00 to 13:30 and dinner seatings from 17:30 to 20:30. The holidays are Bali's busiest season, so book as soon as your plans are set.",
   },
   {
     question: "Can you stay overnight at Locavore NXT over Christmas or New Year?",
@@ -218,9 +218,9 @@ const ChristmasNewYearGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 </span>
                 <ul className="mt-5 flex flex-col gap-3 text-[1.0625rem] leading-relaxed">
                   <li>
-                    <strong>Open:</strong> lunch (starting at 12:00) and dinner
-                    (starting at 17:30) on 24th to 25th December and 31st
-                    December to 1st January 2027.
+                    <strong>Open:</strong> lunch (seatings 12:00 to 13:30) and
+                    dinner (seatings 17:30 to 20:30) on 24th to 25th December
+                    and 31st December to 1st January 2027.
                   </li>
                   <li>
                     <strong>The menu:</strong> Locavore NXT serves The Source
@@ -245,8 +245,9 @@ const ChristmasNewYearGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 and New Year’s Day, for both lunch and dinner.
               </P>
               <P className="mt-4">
-                Lunch seatings start at 12:00 and dinner seatings from 17:30.
-                The booking page shows the available times on each date. The
+                Lunch seatings start at 12:00, with the latest at 13:30. Dinner
+                seatings start at 17:30, with the latest at 20:30. The booking
+                page shows the available times on each date. The
                 holidays are Bali’s busiest season, so we recommend booking as
                 soon as your plans are set.
               </P>
