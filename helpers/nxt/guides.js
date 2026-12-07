@@ -44,7 +44,7 @@ export const NXT_GUIDES = [
     readTime: '6 min',
     thumbnail: '/guides/whole-banana-tree.webp',
     published: '2026-09-08',
-    updated: '2026-12-04',
+    updated: '2026-12-07',
     live: true,
   },
   {

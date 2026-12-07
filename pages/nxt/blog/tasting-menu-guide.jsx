@@ -53,7 +53,7 @@ const FAQS = [
   {
     question: "How often does the Locavore NXT menu change?",
     answer:
-      "The menu changes every 6 months, following a research and development cycle that brings an entirely new set of dishes and Creative Beverage Pairings each time. The current menu is The Source 2.0, with 13 courses made completely with ingredients that grow in Indonesia.",
+      "The menu changes every 6 months, following a research and development cycle that brings an entirely new set of dishes and Creative Beverage Pairings each time. The current menu is The Source 2.0, with 14 courses made completely with ingredients that grow in Indonesia.",
   },
   {
     question: "Can you celebrate a birthday or anniversary at Locavore NXT?",
@@ -142,7 +142,7 @@ const TastingMenuGuide = ({ homeAPI, settingAPI, footerAPI }) => {
       <FAQPageSchema faqs={FAQS} />
       <ArticleSchema
         headline={article.title}
-        description="What to expect from the Locavore NXT tasting menu in Ubud, Bali: 13 courses, the price, pairings, dress code and how long dinner takes."
+        description="What to expect from the Locavore NXT tasting menu in Ubud, Bali: 14 courses, the price, pairings, dress code and how long dinner takes."
         url={absoluteUrl(router.pathname)}
         image={absoluteUrl(HERO_IMAGE)}
         datePublished={PUBLISH_DATE}
@@ -174,7 +174,7 @@ const TastingMenuGuide = ({ homeAPI, settingAPI, footerAPI }) => {
               </p>
               <P className="text-xl sm:text-2xl leading-snug font-serif">
                 Locavore NXT serves one set tasting menu, called The Source 2.0:
-                13 courses at IDR 2,250,000++ per person. The tasting menu
+                14 courses at IDR 2,250,000++ per person. The tasting menu
                 follows a 6-month research and development cycle, and each new
                 season presents an entirely new set of dishes and Creative
                 Beverage Pairings. There’s no à la carte. Everyone at the table
@@ -195,7 +195,7 @@ const TastingMenuGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 <ul className="mt-5 flex flex-col gap-3 text-[1.0625rem] leading-relaxed">
                   <li>
                     <strong>The menu:</strong> one set tasting menu, The Source
-                    2.0 (13 courses), no à la carte options available. The menu
+                    2.0 (14 courses), no à la carte options available. The menu
                     changes every season on a 6-month cycle.
                   </li>
                   <li>
@@ -231,7 +231,7 @@ const TastingMenuGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 alt={HERO_ALT}
                 width={1600}
                 height={1067}
-                caption="The whole banana ‘tree’, one of the 13 courses on The Source 2.0."
+                caption="The whole banana ‘tree’, one of the 14 courses on The Source 2.0."
               />
 
               <H2>How much does the Locavore NXT tasting menu cost?</H2>
@@ -262,7 +262,7 @@ const TastingMenuGuide = ({ homeAPI, settingAPI, footerAPI }) => {
               <H2>How long does the dining experience take?</H2>
               <P>
                 Plan for three to three and a half hours at Locavore NXT. The
-                tasting menu consists of 13 courses and they arrive one at a
+                tasting menu consists of 14 courses and they arrive one at a
                 time, so the meal is meant to be the evening, not slotted in
                 before something else. We’d keep the rest of the night clear.
               </P>
