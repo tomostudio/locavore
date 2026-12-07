@@ -19,8 +19,8 @@ export const NXT_GUIDES = [
     category: 'Occasions',
     readTime: '4 min',
     thumbnail: '/guides/nxt-aerial.webp',
-    published: '2026-12-02',
-    updated: '2026-12-02',
+    published: '2026-12-07',
+    updated: '2026-12-07',
     live: true,
   },
   {
@@ -32,7 +32,7 @@ export const NXT_GUIDES = [
     readTime: '5 min',
     thumbnail: '/guides/nxt-dining-room.webp',
     published: '2026-09-08',
-    updated: '2026-12-04',
+    updated: '2026-12-07',
     live: true,
   },
   {
