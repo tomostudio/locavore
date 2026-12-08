@@ -47,9 +47,11 @@ const HERO_HEIGHT = 1067;
 
 const BOOKING_URL =
   "https://revasi.net/bars/nightrooster/availability?utm_source=website&utm_medium=referral&utm_campaign=night-rooster-ubuds-award-winning-cocktail-bar";
-// The menu page of the new Night Rooster website. It 404s until that site
-// launches, so check it loads before this article goes live.
-const MENU_URL = "https://thenightrooster.com/menu";
+// The new Night Rooster website. Its pages 404 until it launches, so check
+// they load before this article goes live.
+const NR_SITE = "https://thenightrooster.com";
+const MENU_URL = `${NR_SITE}/menu`;
+const STORY_URL = `${NR_SITE}/about`;
 
 // Same awards, order and links as the Night Rooster website (awardLogos).
 const AWARDS = [
@@ -539,9 +541,10 @@ const NightRoosterGuide = ({ homeAPI, settingAPI, footerAPI }) => {
               </P>
               <P className="mt-4">
                 You’ll find us at Jl. Goutama Sel. No.5 in Ubud: look for the
-                sign at the entrance. For our story and more about the bar, see{" "}
-                <InlineLink destination="/family/night-rooster">
-                  Night Rooster’s page
+                sign at the entrance. For our story and more about the bar,
+                visit{" "}
+                <InlineLink destination={STORY_URL} blank>
+                  thenightrooster.com
                 </InlineLink>
                 .
               </P>
