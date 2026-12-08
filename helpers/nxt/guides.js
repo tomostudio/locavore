@@ -23,6 +23,25 @@ export const NXT_GUIDES = [
     updated: '2026-12-07',
     live: true,
   },
+  // Sister venue on the NXT blog on purpose: the venues send readers to each
+  // other. `family` puts a link back to this piece on /family/night-rooster.
+  {
+    title: "Night Rooster: Ubud's Award-Winning Cocktail Bar",
+    description:
+      'The awards, the folklore cocktails, Eccentric Eats, and how to book a seat at the bar.',
+    href: '/nxt/blog/night-rooster-guide',
+    category: 'Drinks',
+    readTime: '5 min',
+    thumbnail: '/guides/night-rooster-hero.webp',
+    // Planned go-live; set both to the real day when it goes live.
+    published: '2026-12-14',
+    updated: '2026-12-14',
+    live: true,
+    family: {
+      slug: 'night-rooster',
+      label: "Read about Night Rooster's awards and cocktails",
+    },
+  },
   {
     title: 'How to Get a Reservation at Locavore NXT',
     description:
