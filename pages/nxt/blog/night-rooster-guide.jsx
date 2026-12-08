@@ -47,8 +47,9 @@ const HERO_HEIGHT = 1067;
 
 const BOOKING_URL =
   "https://revasi.net/bars/nightrooster/availability?utm_source=website&utm_medium=referral&utm_campaign=night-rooster-ubuds-award-winning-cocktail-bar";
-const MENU_URL =
-  "https://www.flipsnack.com/9FD7FFBBDC9/digital-menu-night-rooster-7jeo59tbdc";
+// The menu page of the new Night Rooster website. It 404s until that site
+// launches, so check it loads before this article goes live.
+const MENU_URL = "https://thenightrooster.com/menu";
 
 // Same awards, order and links as the Night Rooster website (awardLogos).
 const AWARDS = [
@@ -348,6 +349,9 @@ const NightRoosterGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                   </li>
                 ))}
               </ul>
+              <P className="mt-4">
+                <Mark>[CHECK WITH ALEXA: are any awards missing from this list?]</Mark>
+              </P>
               <P className="mt-6">
                 Tatler singles out how Raka Ambarawan, who leads the bar,
                 chooses local botanicals over imported ingredients.
@@ -400,9 +404,9 @@ const NightRoosterGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 Rare Dry Gin, our house-made sweet vermouth, Campari and
                 Kintamani orange peel, at IDR 240,000++. See the{" "}
                 <InlineLink destination={MENU_URL} blank>
-                  full menu
+                  menu on our website
                 </InlineLink>{" "}
-                for every drink and price.
+                for more drinks and their prices.
               </P>
 
               <FigurePair
