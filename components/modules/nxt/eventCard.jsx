@@ -42,7 +42,7 @@ const EventCard = ({
           className="opacity-0 group-hover:opacity-100"
         />
       </div>
-      <div className="w-full flex items-center grow">
+      <div className="w-full">
         <span className="font-bold text-d-body sm:text-m-title md:text-m-subheading line-clamp-2 leading-[32px]">
           {title}
         </span>

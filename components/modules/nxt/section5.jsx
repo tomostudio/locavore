@@ -18,7 +18,7 @@ export const Section5ComponentInner = ({ eventList, eventSection }) => {
             <span className="text-[#BEC29D] uppercase text-center font-funkturm text-m-additionalTitle sm:text-[4rem] md:text-[5rem] lg:text-d-additionalTitle leading-full">
               {eventSection.heading}
             </span>
-            <div className="w-full sm:max-w-none mx-auto mt-8 mb-8 sm:mt-8 sm:mb-8 md:my-16 grid grid-cols-1 justify-items-center md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-8">
+            <div className="w-full sm:max-w-none mx-auto mt-8 mb-8 sm:mt-8 sm:mb-8 md:my-16 grid grid-cols-1 justify-items-center items-stretch auto-rows-fr md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-8">
               {eventList.map((e, id) => (
                 <EventCard
                   key={id}
