@@ -56,37 +56,37 @@ const AWARDS = [
     name: "Top 500 Bars",
     year: "2026",
     detail:
-      "[CHECK WITH ALEXA: which year and which position? The linked page is titled 451–500, 2025]",
+      "[CHECK WITH ALEXA: which year and which position? Other sites give 472nd in 2025; the linked page is titled 451–500, 2025]",
     href: "https://www.top500bars.com/copie-de-451-500-2024",
   },
   {
     name: "Tatler Best Indonesia",
     year: "2026",
-    detail: "one of the 20 best bars in Indonesia",
+    detail: "11th of the 20 best bars in Indonesia",
     href: "https://www.tatlerasia.com/dining/drinks/20-bar-terbaik-tatler-best-indonesia-2026-id",
   },
   {
     name: "50 Best Discovery",
     year: "",
-    detail: "listed on 50 Best Discovery",
+    detail: "listed, without a ranking",
     href: "https://www.theworlds50best.com/discovery/Establishments/Indonesia/Bali/Night-Rooster-by-Locavore-NXT.html",
   },
   {
     name: "Tatler Best",
     year: "2025",
-    detail: "[CHECK WITH ALEXA: which Tatler Best list in 2025?]",
+    detail: "[CHECK WITH ALEXA: which Tatler Best list in 2025, and which position, if any?]",
     href: "https://www.tatlerasia.com/dining/night-rooster?listId=282",
   },
   {
     name: "Travel + Leisure Asia Tastemakers",
     year: "2025/26",
-    detail: "named among the best bars in Indonesia",
+    detail: "named among the best bars in Indonesia [CHECK WITH ALEXA: position on the list, if it has one]",
     href: "https://www.travelandleisureasia.com/sea/tl-tastemakers/tl-tastemakers-2025-26-these-are-the-best-bars-in-indonesia/",
   },
   {
     name: "Tatler Best Asia 100 Bars",
     year: "2024",
-    detail: "one of Tatler's 100 best bars in Asia",
+    detail: "one of Tatler's 100 best bars in Asia [CHECK WITH ALEXA: position on the list, if it has one]",
     href: "https://www.tatlerasia.com/dining/night-rooster?listId=282",
   },
 ];
@@ -95,7 +95,7 @@ const FAQS = [
   {
     question: "Where is Night Rooster?",
     answer:
-      "Night Rooster is at Jl. Goutama Sel. No.5 [CHECK WITH ALEXA: address: Jl. Goutama Sel. No.5 or Jl. Goutama Utara No. 5?] in Ubud, Bali. It is the cocktail bar of the Locavore Group, the family behind Locavore NXT and Nusantara.",
+      "Night Rooster is at Jl. Goutama Sel. No.5, Ubud, Kecamatan Ubud, Kabupaten Gianyar, Bali 80571, Indonesia. It is the cocktail bar of the Locavore Group, the family behind Locavore NXT and Nusantara.",
   },
   {
     question: "What time does Night Rooster open?",
@@ -105,12 +105,12 @@ const FAQS = [
   {
     question: "Do you need to book Night Rooster?",
     answer:
-      "Booking is the surest way to get a seat. You can book online for 1 to 7 guests: seats at the bar for up to 4, and lounge tables for up to 7. [CHECK WITH ALEXA: are walk-ins welcome?]",
+      "Walk-ins are welcome, and we usually keep some seats for walk-ins only. Booking is still recommended, especially at weekends, on holidays and during events. You can book online for 1 to 7 guests: seats at the bar for up to 4, and lounge tables for up to 7.",
   },
   {
     question: "What awards has Night Rooster won?",
     answer:
-      "Night Rooster is one of Tatler Best Indonesia's 20 best bars for 2026. Tatler also named it one of the 100 best bars in Asia in 2024, Travel + Leisure Asia's Tastemakers 2025/26 named it among the best bars in Indonesia, and it is listed on 50 Best Discovery and Top 500 Bars.",
+      "Night Rooster is 11th on Tatler Best Indonesia's 2026 list of the 20 best bars in Indonesia. Tatler also named it one of the 100 best bars in Asia in 2024, Travel + Leisure Asia's Tastemakers 2025/26 named it among the best bars in Indonesia, and it is listed on 50 Best Discovery and Top 500 Bars.",
   },
   {
     question: "Does Night Rooster serve food?",
@@ -144,6 +144,23 @@ const InlineLink = ({ destination, blank, children }) => (
 const Caption = ({ children }) => (
   <figcaption className="mt-3 text-sm opacity-60">{children}</figcaption>
 );
+
+// A fact still waiting on Alexa, highlighted yellow on the preview. Write each
+// marker out in full inside <Mark>, so scripts/check-placeholders.js finds it
+// and stops a production build while one is left.
+const Mark = ({ children }) => (
+  <mark className="bg-yellow-300 text-black px-1 rounded-sm box-decoration-clone">
+    {children}
+  </mark>
+);
+
+const MARKER = /(\[CHECK\s+WITH\s+ALEXA[^\]]*\])/;
+
+// Highlights the markers inside a plain string, such as an FAQ answer.
+const highlight = (text) =>
+  text
+    .split(MARKER)
+    .map((part, i) => (i % 2 ? <Mark key={i}>{part}</Mark> : part));
 
 // Responsive article figure: full-column WebP with an optional caption.
 const Figure = ({ src, alt, width, height, caption }) => (
@@ -288,10 +305,10 @@ const NightRoosterGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 </span>
                 <ul className="mt-5 flex flex-col gap-3 text-[1.0625rem] leading-relaxed">
                   <li>
-                    <strong>Awards:</strong> one of Tatler Best Indonesia’s 20
-                    best bars for 2026, Tatler Best Asia 100 Bars 2024, Travel +
-                    Leisure Asia Tastemakers 2025/26, and listed on 50 Best
-                    Discovery and Top 500 Bars.
+                    <strong>Awards:</strong> 11th on Tatler Best Indonesia 2026,
+                    Tatler Best Asia 100 Bars 2024, Travel + Leisure Asia
+                    Tastemakers 2025/26, and listed on 50 Best Discovery and Top
+                    500 Bars.
                   </li>
                   <li>
                     <strong>Cocktails:</strong> signature cocktails built on
@@ -303,12 +320,11 @@ const NightRoosterGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                     team behind Locavore NXT.
                   </li>
                   <li>
-                    <strong>Open:</strong> every day from 17:00 until [CHECK
-                    WITH ALEXA: closing time].
+                    <strong>Open:</strong> every day from 17:00 until{" "}
+                    <Mark>[CHECK WITH ALEXA: closing time]</Mark>.
                   </li>
                   <li>
-                    <strong>Where:</strong> Jl. Goutama Sel. No.5, Ubud.{" "}
-                    [CHECK WITH ALEXA: address: Jl. Goutama Sel. No.5 or Jl. Goutama Utara No. 5?]
+                    <strong>Where:</strong> Jl. Goutama Sel. No.5, Ubud, Kecamatan Ubud, Kabupaten Gianyar, Bali 80571, Indonesia.
                   </li>
                   <li>
                     <strong>Booking:</strong> online, for 1 to 7 guests.
@@ -328,7 +344,7 @@ const NightRoosterGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                       {award.name}
                       {award.year && ` ${award.year}`}
                     </InlineLink>
-                    : {award.detail}.
+                    : {highlight(award.detail)}.
                   </li>
                 ))}
               </ul>
@@ -406,9 +422,10 @@ const NightRoosterGuide = ({ homeAPI, settingAPI, footerAPI }) => {
               <H2>Who is behind the bar at Night Rooster?</H2>
               <P>
                 The bar is led by Head Alchemist Raka Ambarawan. Raka has been
-                with Locavore since the original restaurant, more than a decade
-                ago, and today he runs the drinks programme across the whole
-                Locavore Group. Night Rooster is still his own project: he is
+                with Locavore since{" "}
+                <Mark>[CHECK WITH ALEXA: which year did Raka join Locavore?]</Mark>,
+                back at the original restaurant, and today he runs the drinks
+                programme across the whole Locavore Group. Night Rooster is still his own project: he is
                 usually trialling ideas with newly foraged botanicals, and if
                 you ask what he is working on, he may well pour you a taste.
               </P>
@@ -438,8 +455,11 @@ const NightRoosterGuide = ({ homeAPI, settingAPI, footerAPI }) => {
               <P>
                 Night Rooster serves food too. Eccentric Eats is bar food made
                 by the same team behind Locavore NXT: it looks like bar food at
-                first glance, but ordinary was never really an option. [CHECK
-                WITH ALEXA: two or three dishes to name, and what is in them]
+                first glance, but ordinary was never really an option.{" "}
+                <Mark>
+                  [CHECK WITH ALEXA: two or three dishes to name, and what is in
+                  them]
+                </Mark>
               </P>
 
               <Figure
@@ -499,13 +519,14 @@ const NightRoosterGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 .
               </P>
               <P className="mt-4">
-                Night Rooster is open every day from 17:00 until [CHECK WITH
-                ALEXA: closing time]. [CHECK WITH ALEXA: are walk-ins welcome,
-                or is booking recommended?]
+                Night Rooster is open every day from 17:00 until{" "}
+                <Mark>[CHECK WITH ALEXA: closing time]</Mark>. Walk-ins are
+                welcome, and we usually keep some seats for walk-ins only.
+                Booking is still recommended, especially at weekends, on
+                holidays and during events.
               </P>
               <P className="mt-4">
-                You’ll find us at Jl. Goutama Sel. No.5{" "}
-                [CHECK WITH ALEXA: address: Jl. Goutama Sel. No.5 or Jl. Goutama Utara No. 5?] in Ubud: look for the
+                You’ll find us at Jl. Goutama Sel. No.5 in Ubud: look for the
                 sign at the entrance. For our story and more about the bar, see{" "}
                 <InlineLink destination="/family/night-rooster">
                   Night Rooster’s page
@@ -539,7 +560,7 @@ const NightRoosterGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                       {faq.question}
                     </h3>
                     <p className="mt-2 text-[1.0625rem] leading-relaxed opacity-80">
-                      {faq.answer}
+                      {highlight(faq.answer)}
                     </p>
                   </div>
                 ))}
