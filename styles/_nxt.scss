@@ -1,31 +1,33 @@
+// Desktop NXT navigation: a row of pills where each pill overlaps the one
+// before it by $nxt-nav-overlap and sits on top of it.
+$nxt-nav-overlap: 28px;
+
 #nxtNavigation {
   flex-flow: nowrap;
   & > * {
     display: block;
-    flex-grow: 1;
-    width: calc((100% + (28px * 5)) / 5);
+    // Size each pill to its label, then share the leftover width equally, so a
+    // long label (EVENTS & PROGRAMS) gets the same breathing room as a short one.
+    flex: 1 1 auto;
+    white-space: nowrap;
     margin-top: -1px;
+    margin-left: -$nxt-nav-overlap;
 
-    margin-left: -28px;
-    // FIRST CARD
-    &:nth-child(1) {
-      z-index: 1;
+    &:first-child {
       margin-left: 0px;
     }
-    &:nth-child(2) {
-      z-index: 2;
+
+    // The next pill covers this pill's right end. Pad for it so the label stays
+    // centred in the part you can see instead of running under the next pill.
+    &:not(:last-child) {
+      padding-right: calc(1rem + #{$nxt-nav-overlap});
     }
-    // FIRST CARD
-    &:nth-child(3) {
-      z-index: 3;
-    }
-    // FIRST CARD
-    &:nth-child(4) {
-      z-index: 4;
-    }
-    // FIRST CARD
-    &:nth-child(5) {
-      z-index: 4;
+
+    // Each pill sits on top of the one before it.
+    @for $i from 1 through 6 {
+      &:nth-child(#{$i}) {
+        z-index: $i;
+      }
     }
   }
 }
