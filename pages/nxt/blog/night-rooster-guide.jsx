@@ -459,10 +459,16 @@ const NightRoosterGuide = ({ homeAPI, settingAPI, footerAPI }) => {
               <P>
                 Night Rooster serves food too. Eccentric Eats is bar food made
                 by the same team behind Locavore NXT: it looks like bar food at
-                first glance, but ordinary was never really an option.{" "}
+                first glance, but ordinary was never really an option.
+              </P>
+              <P className="mt-4">
                 <Mark>
-                  [CHECK WITH ALEXA: two or three dishes to name, and what is in
-                  them]
+                  Think oxtail croquettes, rabbit sausage and a toasted beef
+                  sandwich, or a cured pumpkin sando, with sour cream and chives
+                  on milk bread. On Saturdays the grill comes out for Skewed
+                  Tastes: skewers cooked over an open fire. [CHECK WITH ALEXA:
+                  these dishes come from Tatler’s 2024 review and our photos.
+                  Are they still on the menu? Correct or swap any.]
                 </Mark>
               </P>
 
@@ -493,7 +499,9 @@ const NightRoosterGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 Night Rooster and Locavore NXT belong to the same family, so
                 they fit into one evening. Have the tasting menu at Locavore NXT
                 in Lodtunduh, then come into Ubud for a nightcap at Night
-                Rooster, which stays open late.
+                Rooster, which stays open late. The two are about 15 to 20
+                minutes apart by car or scooter, depending on traffic, and 10
+                minutes at the quickest.
               </P>
               <P className="mt-4">
                 Read our{" "}
