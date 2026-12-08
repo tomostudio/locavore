@@ -145,7 +145,7 @@ const InlineLink = ({ destination, blank, children }) => (
 );
 
 const Caption = ({ children }) => (
-  <figcaption className="mt-3 text-sm opacity-60">{children}</figcaption>
+  <figcaption className="mt-3 text-sm text-black/60">{children}</figcaption>
 );
 
 // A fact still waiting on Alexa, highlighted yellow on the preview. Write each
@@ -176,7 +176,7 @@ const Figure = ({ src, alt, width, height, caption }) => (
       sizes="(max-width: 800px) 100vw, 800px"
       className="w-full h-auto rounded-2xl"
     />
-    {caption && <Caption>{caption}</Caption>}
+    {caption && <Caption>{highlight(caption)}</Caption>}
   </figure>
 );
 
@@ -197,7 +197,7 @@ const FigurePair = ({ images, caption }) => (
         />
       ))}
     </div>
-    {caption && <Caption>{caption}</Caption>}
+    {caption && <Caption>{highlight(caption)}</Caption>}
   </figure>
 );
 
@@ -554,7 +554,7 @@ const NightRoosterGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 alt="The Night Rooster sign glowing at the entrance at night, with an arrow pointing the way in"
                 width={1600}
                 height={1067}
-                caption="The sign at Night Rooster’s entrance on Jl. Goutama."
+                caption="The sign at Night Rooster’s entrance on Jl. Goutama. [CHECK WITH ALEXA AND ADI: replace with an up-to-date photo of the sign, or a different photo entirely]"
               />
 
               <div className="my-14 flex justify-center">
