@@ -20,6 +20,7 @@ import FamilyMenu from '@/components/modules/family/familyMenu'
 import FamilyMenuMobile from '@/components/modules/family/familyMenuMobile'
 import InstagramEmbed from '@/components/modules/family/instagramEmbed'
 import AwardsSection from '@/components/modules/family/awardsSection'
+import { guideForFamily } from '@/helpers/nxt/guides'
 
 // Helpers
 import { useAppContext } from 'context/state'
@@ -52,6 +53,9 @@ const FamilySlug = ({
 
   // Get a stable slug to avoid hydration glitches
   const slug = router.query?.slug || family?.slug?.current
+
+  // An NXT blog article about this venue, linked under its awards.
+  const familyGuide = guideForFamily(family?.slug?.current)
 
   useEffect(() => {
     appContext.setHeader({ headerStyle: dark ? 'white' : 'black' })
@@ -293,6 +297,16 @@ const FamilySlug = ({
               <div className='editor-styling w-full mt-8 max-md:max-w-lg'>
                 <PortableText value={family.description} components={serializers} />
                 <AwardsSection awards={family.awards} />
+                {familyGuide && (
+                  <p className='mt-6 text-center'>
+                    <FancyLink
+                      destination={familyGuide.href}
+                      className={`underline ${transition.fade}`}
+                    >
+                      {familyGuide.family.label}
+                    </FancyLink>
+                  </p>
+                )}
               </div>
             </div>
             {!family.disableInstagram && family.elfsightCode && (

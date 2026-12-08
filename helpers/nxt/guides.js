@@ -91,3 +91,8 @@ export const nextLiveGuide = (href) => {
 
 // Guide metadata by route, for pages that need their own dates.
 export const guideByHref = (href) => NXT_GUIDES.find((g) => g.href === href)
+
+// The live guide about a family venue (its `family.slug`), for the link back
+// from /family/[slug]; null when there is none.
+export const guideForFamily = (slug) =>
+  NXT_GUIDES.find((g) => g.live && g.family?.slug === slug) || null
