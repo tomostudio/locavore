@@ -62,13 +62,13 @@ const AWARDS = [
   {
     name: "Tatler Best Indonesia",
     year: "2026",
-    detail: "No. 11 on the list of the 20 best bars in Indonesia",
+    detail: "one of the 20 best bars in Indonesia",
     href: "https://www.tatlerasia.com/dining/drinks/20-bar-terbaik-tatler-best-indonesia-2026-id",
   },
   {
     name: "50 Best Discovery",
     year: "",
-    detail: "listed by 50 Best as a bar worth a visit",
+    detail: "listed on 50 Best Discovery",
     href: "https://www.theworlds50best.com/discovery/Establishments/Indonesia/Bali/Night-Rooster-by-Locavore-NXT.html",
   },
   {
@@ -95,7 +95,7 @@ const FAQS = [
   {
     question: "Where is Night Rooster?",
     answer:
-      "Night Rooster is at Jl. Goutama Sel. No.5 in Ubud, Bali. It is the cocktail bar of the Locavore Group, the family behind Locavore NXT and Nusantara.",
+      "Night Rooster is at Jl. Goutama Sel. No.5 [CHECK WITH ALEXA: address: Jl. Goutama Sel. No.5 or Jl. Goutama Utara No. 5?] in Ubud, Bali. It is the cocktail bar of the Locavore Group, the family behind Locavore NXT and Nusantara.",
   },
   {
     question: "What time does Night Rooster open?",
@@ -110,7 +110,7 @@ const FAQS = [
   {
     question: "What awards has Night Rooster won?",
     answer:
-      "Night Rooster is No. 11 on Tatler Best Indonesia's 2026 list of the 20 best bars in Indonesia. Tatler also named it one of the 100 best bars in Asia in 2024, Travel + Leisure Asia's Tastemakers 2025/26 named it among the best bars in Indonesia, and it is listed on 50 Best Discovery and Top 500 Bars.",
+      "Night Rooster is one of Tatler Best Indonesia's 20 best bars for 2026. Tatler also named it one of the 100 best bars in Asia in 2024, Travel + Leisure Asia's Tastemakers 2025/26 named it among the best bars in Indonesia, and it is listed on 50 Best Discovery and Top 500 Bars.",
   },
   {
     question: "Does Night Rooster serve food?",
@@ -288,10 +288,10 @@ const NightRoosterGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 </span>
                 <ul className="mt-5 flex flex-col gap-3 text-[1.0625rem] leading-relaxed">
                   <li>
-                    <strong>Awards:</strong> No. 11 on Tatler Best Indonesia
-                    2026, Tatler Best Asia 100 Bars 2024, Travel + Leisure Asia
-                    Tastemakers 2025/26, and listed on 50 Best Discovery and Top
-                    500 Bars.
+                    <strong>Awards:</strong> one of Tatler Best Indonesia’s 20
+                    best bars for 2026, Tatler Best Asia 100 Bars 2024, Travel +
+                    Leisure Asia Tastemakers 2025/26, and listed on 50 Best
+                    Discovery and Top 500 Bars.
                   </li>
                   <li>
                     <strong>Cocktails:</strong> signature cocktails built on
@@ -307,7 +307,8 @@ const NightRoosterGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                     WITH ALEXA: closing time].
                   </li>
                   <li>
-                    <strong>Where:</strong> Jl. Goutama Sel. No.5, Ubud.
+                    <strong>Where:</strong> Jl. Goutama Sel. No.5, Ubud.{" "}
+                    [CHECK WITH ALEXA: address: Jl. Goutama Sel. No.5 or Jl. Goutama Utara No. 5?]
                   </li>
                   <li>
                     <strong>Booking:</strong> online, for 1 to 7 guests.
@@ -491,9 +492,9 @@ const NightRoosterGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 . You can book a seat at the bar for 1 to 4 guests, or a table
                 in the lounge for 1 to 7. From 4 guests we ask for a credit card
                 to hold the booking, but there is no deposit. For a larger
-                group, call us on{" "}
-                <InlineLink destination="tel:+6281337941987">
-                  +62 813-3794-1987
+                group, message us on{" "}
+                <InlineLink destination="https://wa.me/6281337941987" blank>
+                  WhatsApp
                 </InlineLink>
                 .
               </P>
@@ -503,7 +504,8 @@ const NightRoosterGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 or is booking recommended?]
               </P>
               <P className="mt-4">
-                You’ll find us at Jl. Goutama Sel. No.5 in Ubud: look for the
+                You’ll find us at Jl. Goutama Sel. No.5{" "}
+                [CHECK WITH ALEXA: address: Jl. Goutama Sel. No.5 or Jl. Goutama Utara No. 5?] in Ubud: look for the
                 sign at the entrance. For our story and more about the bar, see{" "}
                 <InlineLink destination="/family/night-rooster">
                   Night Rooster’s page
