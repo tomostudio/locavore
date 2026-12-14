@@ -55,12 +55,13 @@ const STORY_URL = `${NR_SITE}/about`;
 
 // Same awards, order and links as the Night Rooster website (awardLogos), plus
 // Travel + Leisure Asia Tastemakers 2026/27 at the end, which Alexa added.
+// An award without a detail shows only its name and link.
 const AWARDS = [
   {
     // Ranked 472nd in 2025; we leave the position out on purpose.
     name: "Top 500 Bars",
     year: "2025",
-    detail: "listed, without a ranking",
+    detail: "",
     href: "https://www.top500bars.com/copie-de-451-500-2024",
   },
   {
@@ -72,7 +73,7 @@ const AWARDS = [
   {
     name: "50 Best Discovery",
     year: "",
-    detail: "listed, without a ranking",
+    detail: "",
     href: "https://www.theworlds50best.com/discovery/Establishments/Indonesia/Bali/Night-Rooster-by-Locavore-NXT.html",
   },
   {
@@ -96,7 +97,7 @@ const AWARDS = [
   {
     name: "Travel + Leisure Asia Tastemakers",
     year: "2026/27",
-    detail: "listed, without a ranking",
+    detail: "",
     href: "https://www.travelandleisureasia.com/sea/tl-tastemakers/tl-tastemakers-2026-27-these-are-the-best-bars-in-indonesia/",
   },
 ];
@@ -353,7 +354,7 @@ const NightRoosterGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                       {award.name}
                       {award.year && ` ${award.year}`}
                     </InlineLink>
-                    : {highlight(award.detail)}.
+                    {award.detail && <>: {highlight(award.detail)}</>}.
                   </li>
                 ))}
               </ul>
