@@ -40,7 +40,7 @@ const DESCRIPTION =
 // Article hero: feeds the OG / Article-schema image and the in-body figure.
 // All photos come from the Night Rooster website.
 const HERO_ALT =
-  "A Night Rooster cocktail on a wooden table beside a carved rooster and an old framed portrait";
+  "The Kiss of Death cocktail on a wooden table beside a carved rooster and an old framed portrait";
 const HERO_IMAGE = "/guides/night-rooster-hero.webp";
 const HERO_WIDTH = 1600;
 const HERO_HEIGHT = 1067;
@@ -53,13 +53,14 @@ const NR_SITE = "https://thenightrooster.com";
 const MENU_URL = `${NR_SITE}/menu`;
 const STORY_URL = `${NR_SITE}/about`;
 
-// Same awards, order and links as the Night Rooster website (awardLogos).
+// Same awards, order and links as the Night Rooster website (awardLogos), plus
+// Travel + Leisure Asia Tastemakers 2026/27 at the end, which Alexa added.
 const AWARDS = [
   {
+    // Ranked 472nd in 2025; we leave the position out on purpose.
     name: "Top 500 Bars",
-    year: "2026",
-    detail:
-      "[CHECK WITH ALEXA: which year and which position? Other sites give 472nd in 2025; the linked page is titled 451–500, 2025]",
+    year: "2025",
+    detail: "listed, without a ranking",
     href: "https://www.top500bars.com/copie-de-451-500-2024",
   },
   {
@@ -77,20 +78,26 @@ const AWARDS = [
   {
     name: "Tatler Best",
     year: "2025",
-    detail: "[CHECK WITH ALEXA: which Tatler Best list in 2025, and which position, if any?]",
+    detail: "13th of the 20 best bars in Indonesia",
     href: "https://www.tatlerasia.com/dining/night-rooster?listId=282",
   },
   {
     name: "Travel + Leisure Asia Tastemakers",
     year: "2025/26",
-    detail: "named among the best bars in Indonesia [CHECK WITH ALEXA: position on the list, if it has one]",
+    detail: "named among the best bars in Indonesia",
     href: "https://www.travelandleisureasia.com/sea/tl-tastemakers/tl-tastemakers-2025-26-these-are-the-best-bars-in-indonesia/",
   },
   {
     name: "Tatler Best Asia 100 Bars",
     year: "2024",
-    detail: "one of Tatler's 100 best bars in Asia [CHECK WITH ALEXA: position on the list, if it has one]",
+    detail: "one of Tatler's 100 best bars in Asia",
     href: "https://www.tatlerasia.com/dining/night-rooster?listId=282",
+  },
+  {
+    name: "Travel + Leisure Asia Tastemakers",
+    year: "2026/27",
+    detail: "listed, without a ranking",
+    href: "https://www.travelandleisureasia.com/sea/tl-tastemakers/tl-tastemakers-2026-27-these-are-the-best-bars-in-indonesia/",
   },
 ];
 
@@ -103,7 +110,7 @@ const FAQS = [
   {
     question: "What time does Night Rooster open?",
     answer:
-      "Night Rooster opens every day at 17:00 and stays open until [CHECK WITH ALEXA: closing time]. Tables can be booked online from 17:00.",
+      "Night Rooster opens every day at 17:00 and stays open until late. Tables can be booked online from 17:00.",
   },
   {
     question: "Do you need to book Night Rooster?",
@@ -113,7 +120,7 @@ const FAQS = [
   {
     question: "What awards has Night Rooster won?",
     answer:
-      "Night Rooster is 11th on Tatler Best Indonesia's 2026 list of the 20 best bars in Indonesia. Tatler also named it one of the 100 best bars in Asia in 2024, Travel + Leisure Asia's Tastemakers 2025/26 named it among the best bars in Indonesia, and it is listed on 50 Best Discovery and Top 500 Bars.",
+      "Night Rooster is 11th on Tatler Best Indonesia's 2026 list of the 20 best bars in Indonesia. Tatler also named it one of the 100 best bars in Asia in 2024, Travel + Leisure Asia's Tastemakers named it among the best bars in Indonesia in 2025/26 and 2026/27, and it is listed on 50 Best Discovery and Top 500 Bars.",
   },
   {
     question: "Does Night Rooster serve food?",
@@ -284,8 +291,8 @@ const NightRoosterGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 Looking for the best cocktail bar in Ubud? Night Rooster is the
                 Locavore Group’s cocktail bar on Jl. Goutama, where we turn
                 Indonesian folklore into cocktails made with local ingredients.
-                Tatler, Travel + Leisure Asia and 50 Best have all put it on
-                their lists, and it opens every evening from 17:00.
+                Tatler, Travel + Leisure Asia and 50 Best have all put Night
+                Rooster on their lists, and it opens every night from 17:00.
               </P>
 
               <Figure
@@ -293,7 +300,7 @@ const NightRoosterGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 alt={HERO_ALT}
                 width={HERO_WIDTH}
                 height={HERO_HEIGHT}
-                caption="A Night Rooster cocktail beside a carved rooster and an old portrait."
+                caption="‘Kiss of Death’, one of Night Rooster’s signature cocktails."
               />
 
               <div className="my-12 border border-black/20 rounded-2xl p-6 sm:p-8">
@@ -309,22 +316,21 @@ const NightRoosterGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 <ul className="mt-5 flex flex-col gap-3 text-[1.0625rem] leading-relaxed">
                   <li>
                     <strong>Awards:</strong> 11th on Tatler Best Indonesia 2026,
-                    Tatler Best Asia 100 Bars 2024, Travel + Leisure Asia
-                    Tastemakers 2025/26, and listed on 50 Best Discovery and Top
-                    500 Bars.
+                    Travel + Leisure Asia Tastemakers 2025/26 and 2026/27,
+                    Tatler Best Asia 100 Bars 2024, and listed on 50 Best
+                    Discovery and Top 500 Bars.
                   </li>
                   <li>
                     <strong>Cocktails:</strong> signature cocktails built on
-                    Indonesian folklore, and classics with house-made twists
-                    from IDR 140,000++.
+                    Indonesian ingredients and folklore, and classics with
+                    house-made twists from IDR 140,000++.
                   </li>
                   <li>
                     <strong>Food:</strong> Eccentric Eats, bar food from the
                     team behind Locavore NXT.
                   </li>
                   <li>
-                    <strong>Open:</strong> every day from 17:00 until{" "}
-                    <Mark>[CHECK WITH ALEXA: closing time]</Mark>.
+                    <strong>Open:</strong> every day from 17:00 until late.
                   </li>
                   <li>
                     <strong>Where:</strong> Jl. Goutama Sel. No.5, Ubud, Kecamatan Ubud, Kabupaten Gianyar, Bali 80571, Indonesia.
@@ -351,12 +357,9 @@ const NightRoosterGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                   </li>
                 ))}
               </ul>
-              <P className="mt-4">
-                <Mark>[CHECK WITH ALEXA: are any awards missing from this list?]</Mark>
-              </P>
               <P className="mt-6">
                 Tatler singles out how Raka Ambarawan, who leads the bar,
-                chooses local botanicals over imported ingredients.
+                chooses local biodiversity over imported ingredients.
               </P>
 
               <Figure
@@ -369,9 +372,9 @@ const NightRoosterGuide = ({ homeAPI, settingAPI, footerAPI }) => {
 
               <H2>What makes the cocktails at Night Rooster different?</H2>
               <P>
-                Every signature cocktail at Night Rooster starts with a story
-                from Indonesian folklore: a myth, a spirit or a legend told on
-                the islands. We turn it into a drink with regional botanicals,
+                Every signature cocktail at Night Rooster begins with a story
+                from Indonesian folklore, a myth, a spirit or a legend told on
+                the islands. We turn it into a drink with Indonesian botanicals,
                 foraged ingredients and elixirs we make in house, so you taste
                 the story as well as hear it.
               </P>
@@ -402,8 +405,9 @@ const NightRoosterGuide = ({ homeAPI, settingAPI, footerAPI }) => {
               <P>
                 The classics get the same treatment. On the menu they are called
                 The (Unusual) Usual: familiar names, remixed with Indonesian
-                botanicals. The Negroni, for example, is made with Four Pillars
-                Rare Dry Gin, our house-made sweet vermouth, Campari and
+                botanicals in the style of Night Rooster. The Negroni, for
+                example, is made with Four Pillars Rare Dry Gin, the house-made
+                sweet vermouth, Campari and
                 Kintamani orange peel, at IDR 240,000++. See the{" "}
                 <InlineLink destination={MENU_URL} blank>
                   menu on our website
@@ -428,10 +432,10 @@ const NightRoosterGuide = ({ homeAPI, settingAPI, footerAPI }) => {
               <H2>Who is behind the bar at Night Rooster?</H2>
               <P>
                 The bar is led by Head Alchemist Raka Ambarawan. Raka has been
-                with Locavore since{" "}
-                <Mark>[CHECK WITH ALEXA: which year did Raka join Locavore?]</Mark>,
-                back at the original restaurant, and today he runs the drinks
-                programme across the whole Locavore Group. Night Rooster is still his own project: he is
+                with Locavore since the early days, almost 13 years ago, back
+                at the original restaurant, and today he helps maintain the
+                drinks programme across the whole Locavore Group. Night Rooster
+                is still his own project: he is
                 usually trialling ideas with newly foraged botanicals, and if
                 you ask what he is working on, he may well pour you a taste.
               </P>
@@ -439,8 +443,7 @@ const NightRoosterGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 Behind the bar every night is Putu Esytriana, known as Esy. She
                 was meant to be a pastry chef, then switched to cocktails and
                 made her name on Bali’s competitive bartending circuit. Today
-                she leads the cocktail team at Night Rooster, with a chef’s
-                discipline.
+                she leads the cocktail team at Night Rooster.
               </P>
 
               <FigurePair
@@ -464,14 +467,11 @@ const NightRoosterGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 first glance, but ordinary was never really an option.
               </P>
               <P className="mt-4">
-                <Mark>
-                  Think oxtail croquettes, rabbit sausage and a toasted beef
-                  sandwich, or a cured pumpkin sando, with sour cream and chives
-                  on milk bread. On Saturdays the grill comes out for Skewed
-                  Tastes: skewers cooked over an open fire. [CHECK WITH ALEXA:
-                  these dishes come from Tatler’s 2024 review and our photos.
-                  Are they still on the menu? Correct or swap any.]
-                </Mark>
+                Think mushroom arancini with kimchi emulsion, pulled pork
+                bitterballen, or beef kofta with charred eggplant and sesame
+                chilli oil. There are sandwiches too, from a cured butternut
+                pumpkin with cashew sour cream to beef heart pastrami on milk
+                bread. Vegetarians are looked after across the menu.
               </P>
 
               <Figure
@@ -490,10 +490,10 @@ const NightRoosterGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                   },
                   {
                     src: "/guides/night-rooster-sandwich.webp",
-                    alt: "A member of the Night Rooster team grinning mid-bite, half a toasted beef sandwich in each hand",
+                    alt: "A member of the Night Rooster team grinning mid-bite, half a Beef Heart Pastrami Sando in each hand",
                   },
                 ]}
-                caption="Eccentric Eats in the lounge, left, and a toasted beef sandwich."
+                caption="Eccentric Eats in the lounge, left, and a Beef Heart Pastrami Sando."
               />
 
               <H2>Dinner at Locavore NXT, then drinks at Night Rooster</H2>
@@ -533,9 +533,8 @@ const NightRoosterGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 .
               </P>
               <P className="mt-4">
-                Night Rooster is open every day from 17:00 until{" "}
-                <Mark>[CHECK WITH ALEXA: closing time]</Mark>. Walk-ins are
-                welcome, and we usually keep some seats for walk-ins only.
+                Night Rooster is open every day from 17:00 until late. Walk-ins
+                are welcome, and we usually keep some seats for walk-ins only.
                 Booking is still recommended, especially at weekends, on
                 holidays and during events.
               </P>
@@ -548,14 +547,6 @@ const NightRoosterGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 </InlineLink>
                 .
               </P>
-
-              <Figure
-                src="/guides/night-rooster-entrance.webp"
-                alt="The Night Rooster sign glowing at the entrance at night, with an arrow pointing the way in"
-                width={1600}
-                height={1067}
-                caption="The sign at Night Rooster’s entrance on Jl. Goutama. [CHECK WITH ALEXA AND ADI: replace with an up-to-date photo of the sign, or a different photo entirely]"
-              />
 
               <div className="my-14 flex justify-center">
                 <FancyLink
