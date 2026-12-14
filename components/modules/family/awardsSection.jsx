@@ -1,10 +1,20 @@
 import FancyLink from '@/components/utils/fancyLink'
 import urlFor from '@/helpers/sanity/urlFor'
 
+// Badge images follow a square template (1000×1000, logo inside a 750px box),
+// so each gets a fixed-width slot. A wide lockup would shrink to a sliver in
+// that slot, so it gets a double-width one. Dimensions are in the asset ref:
+// image-<hash>-<width>x<height>-<ext>
+const isWide = (image) => {
+  const match = /-(\d+)x(\d+)-[a-z]+$/.exec(image?.asset?._ref || '')
+  return match ? match[1] / match[2] >= 1.5 : false
+}
+
 const Badge = ({ award }) => {
+  const wide = isWide(award.image)
   const img = (
     <img
-      src={urlFor(award.image).width(240).format('webp').url()}
+      src={urlFor(award.image).width(wide ? 480 : 240).format('webp').url()}
       alt={award.title || ''}
       className='w-full h-auto'
       loading='lazy'
@@ -12,7 +22,7 @@ const Badge = ({ award }) => {
     />
   )
   return (
-    <div className='w-[100px] md:w-[120px] flex justify-center'>
+    <div className={`${wide ? 'w-[200px] md:w-[240px]' : 'w-[100px] md:w-[120px]'} flex justify-center`}>
       {award.link ? (
         <FancyLink
           destination={award.link}
