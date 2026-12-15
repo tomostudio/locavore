@@ -23,6 +23,24 @@ export const NXT_GUIDES = [
     updated: '2026-12-07',
     live: true,
   },
+  // Sister venue on the NXT blog on purpose: the venues send readers to each
+  // other. `family` puts a link back to this piece on /family/night-rooster.
+  {
+    title: "Night Rooster: Ubud's Award-Winning Cocktail Bar",
+    description:
+      'The awards, the folklore cocktails, Eccentric Eats, and how to book a seat at the bar.',
+    href: '/nxt/blog/night-rooster-guide',
+    category: 'Drinks',
+    readTime: '5 min',
+    thumbnail: '/guides/night-rooster-hero.webp',
+    published: '2026-12-15',
+    updated: '2026-12-15',
+    live: true,
+    family: {
+      slug: 'night-rooster',
+      label: "Read about Night Rooster's awards and cocktails",
+    },
+  },
   {
     title: 'How to Get a Reservation at Locavore NXT',
     description:
@@ -72,3 +90,8 @@ export const nextLiveGuide = (href) => {
 
 // Guide metadata by route, for pages that need their own dates.
 export const guideByHref = (href) => NXT_GUIDES.find((g) => g.href === href)
+
+// The live guide about a family venue (its `family.slug`), for the link back
+// from /family/[slug]; null when there is none.
+export const guideForFamily = (slug) =>
+  NXT_GUIDES.find((g) => g.live && g.family?.slug === slug) || null
