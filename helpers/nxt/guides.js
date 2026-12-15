@@ -33,9 +33,8 @@ export const NXT_GUIDES = [
     category: 'Drinks',
     readTime: '5 min',
     thumbnail: '/guides/night-rooster-hero.webp',
-    // Planned go-live; set both to the real day when it goes live.
-    published: '2026-12-14',
-    updated: '2026-12-14',
+    published: '2026-12-15',
+    updated: '2026-12-15',
     live: true,
     family: {
       slug: 'night-rooster',

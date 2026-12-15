@@ -47,11 +47,12 @@ const HERO_HEIGHT = 1067;
 
 const BOOKING_URL =
   "https://revasi.net/bars/nightrooster/availability?utm_source=website&utm_medium=referral&utm_campaign=night-rooster-ubuds-award-winning-cocktail-bar";
-// The new Night Rooster website. Its pages 404 until it launches, so check
-// they load before this article goes live.
+// The new Night Rooster website isn't live yet, so its /menu and /about pages
+// 404. Both links go to the home page (which has the menu) until it launches;
+// then point them at `${NR_SITE}/menu` and `${NR_SITE}/about`.
 const NR_SITE = "https://thenightrooster.com";
-const MENU_URL = `${NR_SITE}/menu`;
-const STORY_URL = `${NR_SITE}/about`;
+const MENU_URL = NR_SITE;
+const STORY_URL = NR_SITE;
 
 // Same awards, order and links as the Night Rooster website (awardLogos), plus
 // Travel + Leisure Asia Tastemakers 2026/27 at the end, which Alexa added.
