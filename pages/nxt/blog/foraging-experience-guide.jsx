@@ -37,8 +37,8 @@ const DESCRIPTION =
   "Join Locavore NXT's forager for a morning in the Payangan jungle near Ubud, with breakfast and a Balinese lunch. IDR 1,250,000++ per person, Monday to Saturday.";
 
 // Article hero: feeds the OG / Article-schema image and the in-body figure.
-// The landscape photos are from Into the Wild; the portraits are from our
-// "Boss In The Wild" story.
+// The landscape, plant and food photos are from Into the Wild; the other
+// portraits are from our "Boss In The Wild" story.
 const HERO_ALT =
   "A forager holding freshly picked leaves and laughing with a small group, in front of a tall flowering shrub";
 const HERO_IMAGE = "/guides/foraging-hero.webp";
@@ -253,7 +253,7 @@ const ForagingExperienceGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 alt={HERO_ALT}
                 width={HERO_WIDTH}
                 height={HERO_HEIGHT}
-                caption="Freshly picked leaves on a foraging morning during Into the Wild: Liquid Basecamp, our event for bartenders. [CHECK WITH ALEXA: does Adi have the photos from the foraging event page without the text on them? They would fit better here.]"
+                caption="Freshly picked leaves on a foraging morning during Into the Wild: Liquid Basecamp, our event for bartenders."
               />
 
               <div className="my-12 border border-black/20 rounded-2xl p-6 sm:p-8">
@@ -396,10 +396,26 @@ const ForagingExperienceGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 cooked with leaves people here grew up with. Today you see those
                 same ingredients in many other places.{" "}
                 <Mark>
-                  [CHECK WITH ALEXA OR YULIA: can Boss name two or three other
-                  things guests usually find or taste?]
+                  [CHECK WITH ALEXA OR YULIA: what else do guests usually find
+                  or taste? The Into the Wild photos show passion fruit, grilled
+                  grubs and a drink poured from bamboo. Are those part of a
+                  normal morning too?]
                 </Mark>
               </P>
+
+              <FigurePair
+                images={[
+                  {
+                    src: "/guides/foraging-passion-flower.webp",
+                    alt: "A hand holding a large passion flower with purple threads, white petals and green sepals",
+                  },
+                  {
+                    src: "/guides/foraging-leaves.webp",
+                    alt: "A bunch of freshly picked young leaves, held on one large leaf",
+                  },
+                ]}
+                caption="A passion flower, left, and freshly picked leaves, from a morning during Into the Wild."
+              />
 
               <H2>How does foraging fit with the tasting menu?</H2>
               <P>
@@ -430,6 +446,21 @@ const ForagingExperienceGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 back, the morning with our forager, and lunch. The ‘++’ means
                 tax and service are added on top.
               </P>
+
+              <FigurePair
+                images={[
+                  {
+                    src: "/guides/foraging-skewers.webp",
+                    alt: "Glazed, grilled skewers on a white plate with half a lime, next to a basket of rice",
+                  },
+                  {
+                    src: "/guides/foraging-sambal.webp",
+                    alt: "A grilled dish covered in red sambal and chopped greens, with lime and small bowls of sambal beside it",
+                  },
+                ]}
+                caption="From the lunch during Into the Wild: grilled skewers with lime, left, and a dish under sambal and greens."
+              />
+
               <P className="mt-4">
                 The foraging comes on top of your meal at NXT. The tasting menu
                 is IDR 2,400,000++ per person, at lunch and at dinner.
