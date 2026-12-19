@@ -67,17 +67,17 @@ const FAQS = [
   {
     question: "What should you wear, and what happens if it rains?",
     answer:
-      "[CHECK WITH ALEXA: what should guests wear and bring, and does foraging go ahead in the rain?]",
+      "[CHECK WITH ALEXA OR YULIA: what should guests wear and bring, and does foraging go ahead in the rain?]",
   },
   {
     question: "Can children join the foraging experience?",
     answer:
-      "[CHECK WITH ALEXA: is there a minimum age for foraging?] For the tasting menu, children over 10 are welcome if you think a meal of several hours suits them.",
+      "[CHECK WITH ALEXA OR YULIA: is there a minimum age for foraging?] For the tasting menu, children over 10 are welcome if you think a meal of several hours suits them.",
   },
   {
     question: "Can you join with allergies or a special diet?",
     answer:
-      "Tell us about allergies and dietary needs when you book, so we know before the day. [CHECK WITH ALEXA: can the breakfast and the jungle lunch be made vegetarian or vegan?]",
+      "Tell us about allergies and dietary needs when you book, so we know before the day. [CHECK WITH ALEXA OR YULIA: can the breakfast and the jungle lunch be made vegetarian or vegan?]",
   },
 ];
 
@@ -107,7 +107,7 @@ const Caption = ({ children }) => (
   <figcaption className="mt-3 text-sm text-black/60">{children}</figcaption>
 );
 
-// A fact still waiting on Alexa, highlighted yellow on the preview. Write each
+// A fact still waiting on Alexa or Yulia, highlighted yellow on the preview. Write each
 // marker out in full inside <Mark>, so scripts/check-placeholders.js finds it
 // and stops a production build while one is left.
 const Mark = ({ children }) => (
@@ -328,8 +328,8 @@ const ForagingExperienceGuide = ({ homeAPI, settingAPI, footerAPI }) => {
               </P>
               <P className="mt-4">
                 The area is still largely untouched. The village has strong
-                adat, or customary law, which protects the land, and
-                development hasn’t taken over.
+                adat, or customary law, which protects the land, and development
+                hasn’t taken over.
               </P>
 
               <FigurePair
@@ -391,13 +391,13 @@ const ForagingExperienceGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 years, in sauces, cocktails and garnishes.
               </P>
               <P className="mt-4">
-                In the early days that got us laughed at. Fine dining in Bali was
-                still chasing wagyu, foie gras and asparagus, while we cooked
-                with leaves people here grew up with. Today you see those same
-                ingredients in many other places.{" "}
+                In the early days that got us laughed at. Fine dining in Bali
+                was still chasing wagyu, foie gras and asparagus, while we
+                cooked with leaves people here grew up with. Today you see those
+                same ingredients in many other places.{" "}
                 <Mark>
-                  [CHECK WITH ALEXA: can Boss name two or three other things
-                  guests usually find or taste?]
+                  [CHECK WITH ALEXA OR YULIA: can Boss name two or three other
+                  things guests usually find or taste?]
                 </Mark>
               </P>
 
