@@ -37,13 +37,14 @@ const DESCRIPTION =
   "Join Locavore NXT's forager for a morning in the Payangan jungle near Ubud, with breakfast and a Balinese lunch. IDR 1,250,000++ per person, Monday to Saturday.";
 
 // Article hero: feeds the OG / Article-schema image and the in-body figure.
-// The landscape, plant and food photos are from Into the Wild; the other
-// portraits are from our "Boss In The Wild" story.
+// All photos are cut from the full-size originals of Into the Wild: Liquid
+// Basecamp, except Pak Agung with Boss, which is from our "Boss In The Wild"
+// story and only exists at 800x1000.
 const HERO_ALT =
   "A forager holding freshly picked leaves and laughing with a small group, in front of a tall flowering shrub";
 const HERO_IMAGE = "/guides/foraging-hero.webp";
-const HERO_WIDTH = 1600;
-const HERO_HEIGHT = 1067;
+const HERO_WIDTH = 2400;
+const HERO_HEIGHT = 1600;
 
 // Foraging is an upgrade on a lunch or dinner booking in Revasi: Monday to
 // Saturday, at least 2 days ahead, at most 10 guests a day. Change the article
@@ -133,6 +134,7 @@ const Figure = ({ src, alt, width, height, caption }) => (
       width={width}
       height={height}
       sizes="(max-width: 800px) 100vw, 800px"
+      quality={90}
       className="w-full h-auto rounded-2xl"
     />
     {caption && <Caption>{highlight(caption)}</Caption>}
@@ -149,9 +151,10 @@ const FigurePair = ({ images, caption }) => (
           key={img.src}
           src={img.src}
           alt={img.alt}
-          width={800}
-          height={1000}
+          width={1600}
+          height={2000}
           sizes="(max-width: 800px) 50vw, 400px"
+          quality={90}
           className="w-full h-auto rounded-2xl"
         />
       ))}
@@ -312,11 +315,11 @@ const ForagingExperienceGuide = ({ homeAPI, settingAPI, footerAPI }) => {
               </P>
 
               <Figure
-                src="/guides/foraging-lunch.webp"
-                alt="A long wooden table under a thatched roof, with guests on both sides raising their drinks before lunch"
-                width={1600}
-                height={1067}
-                caption="Lunch under a thatched roof, after a foraging morning during Into the Wild: Liquid Basecamp."
+                src="/guides/foraging-walk.webp"
+                alt="A group in straw hats walking in single file down a green slope, with tall bamboo behind them"
+                width={2400}
+                height={1600}
+                caption="Walking down through the bamboo on a foraging morning during Into the Wild."
               />
 
               <H2>Where do you go foraging near Ubud?</H2>
@@ -336,14 +339,14 @@ const ForagingExperienceGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 images={[
                   {
                     src: "/guides/foraging-jungle.webp",
-                    alt: "Two people walking between tall, straight trees, with dense green undergrowth up to their shoulders",
+                    alt: "People walking down a steep green slope between tall trees and palms",
                   },
                   {
                     src: "/guides/foraging-bamboo-hive.webp",
-                    alt: "A split length of bamboo with a bee nest inside, a knife pointing at the dark honey pots, and glasses on a banana leaf",
+                    alt: "A man with a knife opening a length of bamboo with a bee nest inside, with bees flying around him",
                   },
                 ]}
-                caption="Into the trees, left, and a bee nest inside a split length of bamboo."
+                caption="Into the trees, left, and opening a bee nest inside a length of bamboo, during Into the Wild."
               />
 
               <H2>Who takes you foraging?</H2>
@@ -376,11 +379,11 @@ const ForagingExperienceGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                     alt: "Pak Agung, in a sarong and headscarf, and Boss striking a playful pose together under the trees",
                   },
                   {
-                    src: "/guides/foraging-group.webp",
-                    alt: "A guide handing a sprig of leaves to a group in colourful raincoats between banana trees",
+                    src: "/guides/foraging-leaf-tasting.webp",
+                    alt: "A forager in a white T-shirt handing out small green leaves to a group",
                   },
                 ]}
-                caption="Left, Pak Agung, in the sarong, with Boss. Right, a group passing leaves around in the rain."
+                caption="Left, Pak Agung, in the sarong, with Boss. Right, handing out leaves during Into the Wild."
               />
 
               <H2>What will you find and taste?</H2>
@@ -398,8 +401,8 @@ const ForagingExperienceGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 <Mark>
                   [CHECK WITH ALEXA OR YULIA: what else do guests usually find
                   or taste? The Into the Wild photos show passion fruit, grilled
-                  grubs and a drink poured from bamboo. Are those part of a
-                  normal morning too?]
+                  grubs and fresh palm sap. Are those part of a normal morning
+                  too?]
                 </Mark>
               </P>
 
@@ -410,11 +413,11 @@ const ForagingExperienceGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                     alt: "A hand holding a large passion flower with purple threads, white petals and green sepals",
                   },
                   {
-                    src: "/guides/foraging-leaves.webp",
-                    alt: "A bunch of freshly picked young leaves, held on one large leaf",
+                    src: "/guides/foraging-passion-fruit.webp",
+                    alt: "Half a passion fruit in an open hand, with orange pulp and dark seeds",
                   },
                 ]}
-                caption="A passion flower, left, and freshly picked leaves, from a morning during Into the Wild."
+                caption="A passion flower, left, and half a passion fruit, from a morning during Into the Wild."
               />
 
               <H2>How does foraging fit with the tasting menu?</H2>
@@ -450,15 +453,15 @@ const ForagingExperienceGuide = ({ homeAPI, settingAPI, footerAPI }) => {
               <FigurePair
                 images={[
                   {
-                    src: "/guides/foraging-skewers.webp",
-                    alt: "Glazed, grilled skewers on a white plate with half a lime, next to a basket of rice",
+                    src: "/guides/foraging-blossom.webp",
+                    alt: "Pink blossom and dark purple berries on red stems, held in a large green leaf",
                   },
                   {
-                    src: "/guides/foraging-sambal.webp",
-                    alt: "A grilled dish covered in red sambal and chopped greens, with lime and small bowls of sambal beside it",
+                    src: "/guides/foraging-leaves.webp",
+                    alt: "A bunch of freshly picked young leaves, held on one large leaf",
                   },
                 ]}
-                caption="From the lunch during Into the Wild: grilled skewers with lime, left, and a dish under sambal and greens."
+                caption="Blossom and berries, left, and freshly picked leaves, from the same morning."
               />
 
               <P className="mt-4">

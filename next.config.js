@@ -29,5 +29,7 @@ module.exports = {
       },
     ],
     formats: ["image/avif", "image/webp"],
+    // 75 is the default; 90 is for photo-led articles.
+    qualities: [75, 90],
   },
 };
