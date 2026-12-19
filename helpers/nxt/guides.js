@@ -42,6 +42,19 @@ export const NXT_GUIDES = [
     },
   },
   {
+    title: 'A Foraging Experience in Bali with Locavore NXT',
+    description:
+      "A morning in the Payangan jungle with NXT's forager: what happens, what it costs, and how to book.",
+    href: '/nxt/blog/foraging-experience-guide',
+    category: 'Experiences',
+    readTime: '5 min',
+    thumbnail: '/guides/foraging-hero.webp',
+    // Planned go-live; set both to the real day when it goes live.
+    published: '2026-12-21',
+    updated: '2026-12-21',
+    live: true,
+  },
+  {
     title: 'How to Get a Reservation at Locavore NXT',
     description:
       'Booking steps, how far ahead to reserve, deposit and cancellation policy, and what to know before you arrive.',
