@@ -281,15 +281,11 @@ const ForagingExperienceGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                     depending on available places.
                   </li>
                   <li>
-                    <strong>How long:</strong> 3 to 4.5 hours.{" "}
-                    <Mark>
-                      [CHECK WITH ALEXA: the booking page says 3 to 4.5 hours,
-                      the event page 3 to 3.5. Which is right?]
-                    </Mark>
+                    <strong>How long:</strong> 3 to 4.5 hours.
                   </li>
                   <li>
                     <strong>Price:</strong> IDR 1,250,000++ per person, with the
-                    car from NXT to the jungle included.
+                    car from NXT to the jungle and back included.
                   </li>
                   <li>
                     <strong>Group size:</strong> up to 10 guests a day.
@@ -328,11 +324,7 @@ const ForagingExperienceGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 We forage in Payangan, on the land of Pak Agung, a farmer and
                 forager we have worked with for years. “His place alone is like
                 a condensed version of the whole landscape,” says Boss, our head
-                forager. “It’s curated, but still feels wild.”{" "}
-                <Mark>
-                  [CHECK WITH ALEXA: do guests still go to Pak Agung’s land, and
-                  is Boss still their guide?]
-                </Mark>
+                forager. “It’s curated, but still feels wild.”
               </P>
               <P className="mt-4">
                 The area is still largely untouched. The village has strong
@@ -360,7 +352,11 @@ const ForagingExperienceGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 and he has been with Locavore for more than 12 years. He was
                 foraging with chefs Eelke Plasmeijer and Ray Adriansyah from the
                 beginning. When chef friends and guests got curious, we started
-                inviting them along.
+                inviting them along.{" "}
+                <Mark>
+                  [CHECK WITH ALEXA OR YULIA: is Boss the one who guides most
+                  foraging mornings?]
+                </Mark>
               </P>
               <P className="mt-4">
                 He has made the mistakes, so you don’t have to. He once picked
@@ -377,14 +373,14 @@ const ForagingExperienceGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 images={[
                   {
                     src: "/guides/foraging-payangan.webp",
-                    alt: "Two people striking a playful pose together under the trees, one in a sarong and headscarf",
+                    alt: "Pak Agung, in a sarong and headscarf, and Boss striking a playful pose together under the trees",
                   },
                   {
                     src: "/guides/foraging-group.webp",
                     alt: "A guide handing a sprig of leaves to a group in colourful raincoats between banana trees",
                   },
                 ]}
-                caption="[CHECK WITH ALEXA: who are the two people on the left?] Right, a group passing leaves around in the rain."
+                caption="Left, Pak Agung, in the sarong, with Boss. Right, a group passing leaves around in the rain."
               />
 
               <H2>What will you find and taste?</H2>
@@ -422,20 +418,17 @@ const ForagingExperienceGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 the easy match: lunch is in the jungle, and dinner at NXT starts
                 from 17:30, so there is time to rest in between.{" "}
                 <Mark>
-                  [CHECK WITH ALEXA: is foraging always on the same day as the
-                  meal, or can guests choose another day?]
+                  [CHECK WITH ALEXA OR YULIA: is foraging always on the same day
+                  as the meal, or can guests choose another day?]
                 </Mark>
               </P>
 
               <H2>How much does the foraging experience cost?</H2>
               <P>
                 It costs IDR 1,250,000++ per person. That includes the light
-                breakfast and coffee at NXT, the car from NXT to the jungle, the
-                morning with our forager, and lunch. The ‘++’ means tax and
-                service are added on top.{" "}
-                <Mark>
-                  [CHECK WITH ALEXA: is the ride back to NXT included too?]
-                </Mark>
+                breakfast and coffee at NXT, the car from NXT to the jungle and
+                back, the morning with our forager, and lunch. The ‘++’ means
+                tax and service are added on top.
               </P>
               <P className="mt-4">
                 The foraging comes on top of your meal at NXT. The tasting menu
