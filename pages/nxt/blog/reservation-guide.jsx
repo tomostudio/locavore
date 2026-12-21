@@ -405,10 +405,17 @@ const ReservationGuide = ({ homeAPI, settingAPI, footerAPI }) => {
               <H2>Other ways to visit NXT</H2>
               <P>
                 Dining isn’t the only way in. You can pair your booking with a
-                morning of <strong>Foraging Experience</strong>, guided by NXT’s
-                forager through Bali’s jungle and farmland. It runs about three
+                morning of{" "}
+                <FancyLink
+                  destination="/nxt/blog/foraging-experience-guide"
+                  className="underline hover:opacity-60 transition-opacity"
+                >
+                  <strong>Foraging Experience</strong>
+                </FancyLink>
+                , guided by NXT’s forager through Bali’s jungle and farmland. It takes 3 to 4.5
                 hours, ends with lunch cooked in nature, and costs IDR
-                1,250,000++ per person with transport from NXT included.
+                1,250,000++ per person with transport from NXT and back
+                included.
               </P>
               <P className="mt-4">
                 There's also the <strong>Full NXT Experience</strong>, which
