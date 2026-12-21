@@ -47,7 +47,7 @@ export const NXT_GUIDES = [
       "A morning in the Payangan jungle with NXT's forager: what happens, what it costs, and how to book.",
     href: '/nxt/blog/foraging-experience-guide',
     category: 'Experiences',
-    readTime: '5 min',
+    readTime: '7 min',
     thumbnail: '/guides/foraging-hero.webp',
     // Planned go-live; set both to the real day when it goes live.
     published: '2026-12-21',

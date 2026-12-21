@@ -34,7 +34,7 @@ const {
 const TITLE = "A Foraging Experience in Bali with Locavore NXT";
 const SEO_TITLE = "Foraging Experience in Bali: A Morning with Locavore NXT";
 const DESCRIPTION =
-  "Join Locavore NXT's forager for a morning in the Payangan jungle near Ubud, with breakfast and a Balinese lunch. IDR 1,250,000++ per person, Monday to Saturday.";
+  "Join Locavore NXT's forager for a morning in the Payangan jungle near Ubud, with breakfast and a Balinese lunch. IDR 1,250,000++ per person.";
 
 // Article hero: feeds the OG / Article-schema image and the in-body figure.
 // All photos are cut from the full-size originals of Into the Wild: Liquid
@@ -48,7 +48,8 @@ const HERO_HEIGHT = 1600;
 
 // Foraging is an upgrade on a lunch or dinner booking in Revasi: Monday to
 // Saturday, at least 2 days ahead, at most 10 guests a day. Change the article
-// when those settings change.
+// when those settings change. Foraging on a different day from the meal, or
+// on a Sunday (subject to availability), goes through the team on WhatsApp.
 const BOOKING_URL =
   "https://revasi.net/restaurants/locavorenxt/availability?utm_source=website&utm_medium=referral&utm_campaign=a-foraging-experience-in-bali-with-locavore-nxt";
 const WHATSAPP_URL = "https://wa.me/6282144956226";
@@ -63,22 +64,22 @@ const FAQS = [
   {
     question: "How far ahead do you need to book the foraging experience?",
     answer:
-      "At least 2 days ahead. We take up to 10 guests a day, from Monday to Saturday, so book earlier if your dates are fixed.",
+      "At least 2 days ahead. We take up to 10 guests a day, from Monday to Saturday, so book earlier if your dates are fixed. Sundays are possible too, subject to availability: message our team on WhatsApp.",
   },
   {
     question: "What should you wear, and what happens if it rains?",
     answer:
-      "[CHECK WITH ALEXA OR YULIA: what should guests wear and bring, and does foraging go ahead in the rain?]",
+      "Wear comfortable walking shoes. Foraging goes ahead in the rain too, and we provide umbrellas and ponchos.",
   },
   {
     question: "Can children join the foraging experience?",
     answer:
-      "[CHECK WITH ALEXA OR YULIA: is there a minimum age for foraging?] For the tasting menu, children over 10 are welcome if you think a meal of several hours suits them.",
+      "Yes, there is no minimum age for foraging. For the tasting menu, children over 10 are welcome if you think a meal of several hours suits them.",
   },
   {
     question: "Can you join with allergies or a special diet?",
     answer:
-      "Tell us about allergies and dietary needs when you book, so we know before the day. [CHECK WITH ALEXA OR YULIA: can the breakfast and the jungle lunch be made vegetarian or vegan?]",
+      "Yes. The breakfast and the lunch in the jungle can be made vegetarian or vegan. Tell us about allergies and dietary needs when you book, so we know before the day.",
   },
 ];
 
@@ -280,8 +281,8 @@ const ForagingExperienceGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                     Lodtunduh and go by car to the jungle in Payangan.
                   </li>
                   <li>
-                    <strong>When:</strong> Monday to Saturday from 8:30 AM,
-                    depending on available places.
+                    <strong>When:</strong> Monday to Saturday from 8:30 AM, and
+                    on Sundays too, depending on available places.
                   </li>
                   <li>
                     <strong>How long:</strong> 3 to 4.5 hours.
@@ -322,6 +323,42 @@ const ForagingExperienceGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 caption="Walking down through the bamboo on a foraging morning during Into the Wild."
               />
 
+              <H2>Why is the foraging experience worth it?</H2>
+              <P>
+                There are plenty of walks through the rice fields around Ubud.
+                This is a different kind of morning: you spend it on a farmer’s
+                own land, with the people who find the ingredients for our
+                kitchen.
+              </P>
+              <ul className="list-disc pl-6 mt-5 flex flex-col gap-3 text-[1.0625rem] sm:text-lg leading-relaxed marker:opacity-50">
+                <li>
+                  <strong>You go with our own forager.</strong> Boss is NXT’s
+                  Sous Chef and Head Forager, not a tour guide, and he has been
+                  foraging for the Locavore kitchen for more than 12 years.
+                </li>
+                <li>
+                  <strong>It’s a farmer’s land, not a tourist trail.</strong>{" "}
+                  You forage on Pak Agung’s land in Payangan, where the
+                  village’s customary law still protects the landscape.
+                </li>
+                <li>
+                  <strong>It’s private and exclusive.</strong> We take no more
+                  than 10 guests a day onto Pak Agung’s private land, so there
+                  is time for every question, and Pak Agung is usually around to
+                  join in.
+                </li>
+                <li>
+                  <strong>Everything is taken care of.</strong> Breakfast and
+                  coffee at NXT, the car there and back, the morning in the
+                  jungle and lunch in nature are all in the price.
+                </li>
+                <li>
+                  <strong>You see where the menu starts.</strong> After a
+                  morning in Payangan, you sit down to The Source 2.0 knowing
+                  the landscape it comes from.
+                </li>
+              </ul>
+
               <H2>Where do you go foraging near Ubud?</H2>
               <P>
                 We forage in Payangan, on the land of Pak Agung, a farmer and
@@ -332,7 +369,25 @@ const ForagingExperienceGuide = ({ homeAPI, settingAPI, footerAPI }) => {
               <P className="mt-4">
                 The area is still largely untouched. The village has strong
                 adat, or customary law, which protects the land, and development
-                hasn’t taken over.
+                hasn’t taken over. “The air’s clean, the people are warm and
+                there’s this calm energy to it that you don’t find in many
+                places anymore,” he adds. “That’s the kind of experience we
+                want to share with our guests. Something honest, grounded and
+                very close to nature.”
+              </P>
+              <P className="mt-4">
+                Boss knew Pak Agung long before he joined Locavore: they used to
+                fish and hunt together, and have a few drinks. At first, Pak
+                Agung didn’t want to send us anything, because he was worried
+                he couldn’t meet our expectations. So we guided him, and today
+                he is one of the farmers who supply our kitchen.
+              </P>
+              <P className="mt-4">
+                Spend a morning on his land and you see the slower pace of
+                farming life in Bali. “They may not have a lot of money, but
+                their land is their insurance for the future,” Boss says of the
+                farmers he works with. “Being a farmer in Bali is a choice to
+                live slow and steady.”
               </P>
 
               <FigurePair
@@ -354,12 +409,18 @@ const ForagingExperienceGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 Everyone calls him Boss. He is NXT’s Sous Chef and Head Forager,
                 and he has been with Locavore for more than 12 years. He was
                 foraging with chefs Eelke Plasmeijer and Ray Adriansyah from the
-                beginning. When chef friends and guests got curious, we started
-                inviting them along.{" "}
-                <Mark>
-                  [CHECK WITH ALEXA OR YULIA: is Boss the one who guides most
-                  foraging mornings?]
-                </Mark>
+                beginning. He has always loved being out in nature, fishing,
+                hunting and exploring, so it came naturally. Eelke and Ray
+                trusted him to lead the way, and when the restaurant got busier,
+                he went out on his own.
+              </P>
+              <P className="mt-4">
+                When chef friends and guests got curious, we started inviting
+                them along. Today he guides most of the foraging mornings
+                himself. As our magazine put it, if you’ve spent more than five
+                minutes with Boss, you’ve probably laughed, learned something
+                about a plant you’ve never heard of, and walked away feeling a
+                little more upbeat about your day.
               </P>
               <P className="mt-4">
                 He has made the mistakes, so you don’t have to. He once picked
@@ -397,13 +458,9 @@ const ForagingExperienceGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 In the early days that got us laughed at. Fine dining in Bali
                 was still chasing wagyu, foie gras and asparagus, while we
                 cooked with leaves people here grew up with. Today you see those
-                same ingredients in many other places.{" "}
-                <Mark>
-                  [CHECK WITH ALEXA OR YULIA: what else do guests usually find
-                  or taste? The Into the Wild photos show passion fruit, grilled
-                  grubs and fresh palm sap. Are those part of a normal morning
-                  too?]
-                </Mark>
+                same ingredients in many other places, and Boss is glad. “It
+                supports local farmers and foragers,” he says. “It means the
+                system’s shifting.”
               </P>
 
               <FigurePair
@@ -433,13 +490,16 @@ const ForagingExperienceGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 tells you what to expect at the table.
               </P>
               <P className="mt-4">
-                We help you plan the morning around your reservation. Dinner is
-                the easy match: lunch is in the jungle, and dinner at NXT starts
-                from 17:30, so there is time to rest in between.{" "}
-                <Mark>
-                  [CHECK WITH ALEXA OR YULIA: is foraging always on the same day
-                  as the meal, or can guests choose another day?]
-                </Mark>
+                Don’t expect one star ingredient. “Our tasting menu is about
+                balance,” Boss says. “Everything has to work together. No
+                ingredient should overshadow the others.”
+              </P>
+              <P className="mt-4">
+                Foraging doesn’t have to be on the day of your meal, but we
+                suggest you come before it, so you know where the ingredients
+                on your plate come from. On the same day, dinner is the easy
+                match: lunch is in the jungle, and dinner at NXT starts from
+                17:30, so there is time to rest in between.
               </P>
 
               <H2>How much does the foraging experience cost?</H2>
@@ -472,7 +532,8 @@ const ForagingExperienceGuide = ({ homeAPI, settingAPI, footerAPI }) => {
               <H2>How do you book the foraging experience?</H2>
               <P>
                 You book it together with your table at Locavore NXT, at least 2
-                days ahead:
+                days ahead. With only 10 places a day, book as soon as your
+                dates are set:
               </P>
               <ol className="list-decimal pl-6 mt-5 flex flex-col gap-3 text-[1.0625rem] sm:text-lg leading-relaxed marker:opacity-50">
                 <li>
@@ -495,6 +556,7 @@ const ForagingExperienceGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 </li>
               </ol>
               <P className="mt-5">
+                Want to forage on a different day from your meal, or on a Sunday?
                 Already have a table, or is your date full? Message our team on{" "}
                 <InlineLink destination={WHATSAPP_URL} blank>
                   WhatsApp
