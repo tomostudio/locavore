@@ -315,7 +315,10 @@ const LunchInUbudGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 You can add a Creative Beverage Pairing, made with the same
                 local, foraged and fermented ingredients as the food. It comes
                 with alcohol, or in a non-alcoholic (or very low-ABV) version,
-                a good choice if you have plans later in the day. Our{" "}
+                a good choice if you have plans later in the day. Prefer wine?
+                The Wine Pairing is a curated selection of earth-friendly wines:
+                natural, biodynamic, organically grown or sustainably farmed.
+                Our{" "}
                 <InlineLink destination="/nxt/blog/tasting-menu-guide">
                   guide to the tasting menu
                 </InlineLink>{" "}
@@ -372,7 +375,7 @@ const LunchInUbudGuide = ({ homeAPI, settingAPI, footerAPI }) => {
               <P>
                 The tasting menu is IDR 2,400,000++ per person. A Creative
                 Beverage Pairing is IDR 950,000++ with alcohol or IDR 750,000++
-                without. The ‘++’ means that 10% service and 11% tax are added
+                without, and the Wine Pairing is IDR 1,800,000++. The ‘++’ means that 10% service and 11% tax are added
                 on top. Any other drinks go on your bill at the end of the meal.
               </P>
 

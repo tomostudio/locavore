@@ -243,6 +243,11 @@ const TastingMenuGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 version. The ++ is tax and service on top.
               </P>
               <P className="mt-4">
+                There is also a Wine Pairing at IDR 1,800,000++ per person: a
+                curated selection of earth-friendly wines that are natural,
+                biodynamic, organically grown or sustainably farmed.
+              </P>
+              <P className="mt-4">
                 You add a credit card to secure the table when you book, and any
                 drinks beyond the pairing are added on the night. Prices are
                 confirmed at checkout, so the booking page always shows the
