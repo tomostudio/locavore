@@ -1,3 +1,4 @@
+import { LIVE_EVENTS } from '@/helpers/nxt/removedEvents'
 import { useEffect } from 'react'
 import { useRouter } from 'next/router'
 
@@ -205,7 +206,7 @@ export async function getStaticProps() {
     *[_type == "homeNxt"]
     `)
   const eventAPI = await client.fetch(`
-  *[_type == "eventList"] | order(thumbnail.date desc)
+  *[_type == "eventList" && ${LIVE_EVENTS}] | order(thumbnail.date desc)
   `)
   const collabAPI = await client.fetch(`
       *[_type == "collaboratorList"] | order(order asc)

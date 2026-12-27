@@ -353,9 +353,8 @@ const ReservationGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 <li>
                   <strong>Arrival time:</strong> Come at your booked seating
                   time. Dinner seatings run from 17:30 to 20:30 and lunch from
-                  12:00 to 13:30. The menu is served as one flowing sequence, so
-                  arriving late might mean missing the opening courses. Contact
-                  our team if you're running late.
+                  12:00 to 13:30. If you're running late, let our team know and
+                  they will do their best to adjust to you.
                 </li>
                 <li>
                   <strong>Dress code:</strong> Relaxed and casual. Wear what you

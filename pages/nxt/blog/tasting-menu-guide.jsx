@@ -269,6 +269,8 @@ const TastingMenuGuide = ({ homeAPI, settingAPI, footerAPI }) => {
               <P className="mt-4">
                 Dinner seatings begin between 17:30 and 20:30, with lunch
                 service available on Thursday to Saturday from 12:00 to 13:30.
+                Short on time? You can ask our reservations team for a faster
+                seating, at lunch or dinner.
               </P>
 
               <H2>What should you wear to Locavore NXT?</H2>

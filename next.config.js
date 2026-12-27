@@ -19,6 +19,12 @@ module.exports = {
         destination: "/nxt/blog/:slug*",
         permanent: true,
       },
+      // The 2024 "Open for Lunch" announcement, replaced by the lunch article.
+      {
+        source: "/nxt/events-programs/lunch-open",
+        destination: "/nxt/blog/lunch-in-ubud-guide",
+        permanent: true,
+      },
     ];
   },
   images: {

@@ -243,7 +243,8 @@ const LunchInUbudGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                     optional Creative Beverage Pairings from IDR 750,000++.
                   </li>
                   <li>
-                    <strong>How long:</strong> about 3 to 3.5 hours.
+                    <strong>How long:</strong> about 3 to 3.5 hours, or faster
+                    if you ask our reservations team.
                   </li>
                   <li>
                     <strong>Where:</strong> Lodtunduh, just south of Ubud.
@@ -263,10 +264,10 @@ const LunchInUbudGuide = ({ homeAPI, settingAPI, footerAPI }) => {
               </P>
               <ul className="list-disc pl-6 mt-5 flex flex-col gap-3 text-[1.0625rem] sm:text-lg leading-relaxed marker:opacity-40">
                 <li>
-                  <strong>You see where you are.</strong> The dining room has
-                  tall glass walls, with green on the other side. At dinner it
-                  is dark outside for most of the meal. At lunch you have the
-                  view.
+                  <strong>You get an exclusive rice field view.</strong> Tall
+                  glass walls look straight out over lush green rice fields, a
+                  view you only get from a table at NXT. Lunch is the time to
+                  have it: at dinner it is dark outside for most of the meal.
                 </li>
                 <li>
                   <strong>You get the whole menu.</strong> Lunch isn’t a
@@ -384,18 +385,29 @@ const LunchInUbudGuide = ({ homeAPI, settingAPI, footerAPI }) => {
               <P className="mt-4">
                 Most guests come by car or scooter, often with a driver.
                 Lodtunduh is quieter than the centre of Ubud, but leave extra
-                time for traffic: the menu is served in one flowing sequence, so
-                if you arrive late you may miss the first courses. Drivers have
-                their own waiting area on site.
+                time for traffic. Running late? Let us know, and our team will
+                do their best to adjust to you. Drivers have their own waiting
+                area on site.
               </P>
               <P className="mt-4">
-                There is no formal dress code. Wear something comfortable for
-                the heat, just not beachwear. And if you still have energy in
+                There is no formal dress code. Wear what you like, just
+                not beachwear. And if you still have energy in
                 the evening, go for a cocktail at{" "}
                 <InlineLink destination="/nxt/blog/night-rooster-guide">
                   Night Rooster
                 </InlineLink>
                 , our bar in Ubud.
+              </P>
+
+              <H2>Can lunch be faster?</H2>
+              <P>
+                Yes. If you have less time, you can ask for a faster seating, at
+                lunch and at dinner. Tell our reservations team before you come,
+                on{" "}
+                <InlineLink destination={WHATSAPP_URL} blank>
+                  WhatsApp
+                </InlineLink>{" "}
+                or by email, so the kitchen can plan for it.
               </P>
 
               <H2>How do you book lunch?</H2>

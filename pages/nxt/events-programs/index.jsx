@@ -1,3 +1,4 @@
+import { LIVE_EVENTS } from '@/helpers/nxt/removedEvents'
 import Layout from '@/components/modules/layout'
 import SEO from '@/components/utils/seo'
 import client from '@/helpers/sanity/client'
@@ -110,7 +111,7 @@ export async function getStaticProps() {
     *[_type == "event"]
     `)
   const eventListAPI = await client.fetch(`
-    *[_type == "eventList"] | order(thumbnail.date desc)
+    *[_type == "eventList" && ${LIVE_EVENTS}] | order(thumbnail.date desc)
     `)
   const homeAPI = await client.fetch(`
     *[_type == "homeNxt"]

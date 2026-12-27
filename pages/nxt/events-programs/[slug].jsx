@@ -1,3 +1,4 @@
+import { LIVE_EVENTS } from '@/helpers/nxt/removedEvents'
 import Layout from '@/components/modules/layout'
 import SEO from '@/components/utils/seo'
 import client from '@/helpers/sanity/client'
@@ -264,7 +265,7 @@ const EventsAndProgramsDetail = ({
 
 export async function getStaticPaths() {
   const res = await client.fetch(`
-        *[_type == "eventList"]
+        *[_type == "eventList" && ${LIVE_EVENTS}]
       `)
 
   const paths = res.map((data) => ({

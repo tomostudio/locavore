@@ -1,3 +1,4 @@
+import { LIVE_EVENTS } from "@/helpers/nxt/removedEvents";
 import client from "@/helpers/sanity/client";
 import { absoluteUrl } from "@/helpers/seo/siteConfig";
 import { NXT_GUIDES } from "@/helpers/nxt/guides";
@@ -36,7 +37,7 @@ const CONTENT_QUERY = `{
     _updatedAt
   },
   "collaborators": *[_type == "collaboratorList" && defined(slug.current)]{ "slug": slug.current, _updatedAt },
-  "events": *[_type == "eventList" && defined(slug.current)]{ "slug": slug.current, _updatedAt },
+  "events": *[_type == "eventList" && defined(slug.current) && ${LIVE_EVENTS}]{ "slug": slug.current, _updatedAt },
   "facilities": *[_type == "facilitiesList" && defined(slug.current)]{ "slug": slug.current, _updatedAt },
 }`;
 
