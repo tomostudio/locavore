@@ -204,11 +204,11 @@ const LunchInUbudGuide = ({ homeAPI, settingAPI, footerAPI }) => {
               </p>
               {/* Answer-first lede: carries the main keyword */}
               <P className="text-xl sm:text-2xl leading-snug font-serif">
-                Some lunches in Ubud are a quick stop between two plans. Lunch
-                at Locavore NXT is the plan: 14 courses over three to three and
-                a half hours, made only with Indonesian ingredients. We serve it
-                from Thursday to Saturday, with seatings from 12:00 to 13:30, at
-                IDR 2,400,000++ per person.
+                Lunch in Ubud can be the main event of your day. At Locavore
+                NXT, it is a tasting menu of 14 courses, made only with
+                Indonesian ingredients, over three to three and a half hours. We
+                serve it from Thursday to Saturday, with seatings from 12:00 to
+                13:30, at IDR 2,400,000++ per person.
               </P>
 
               <Figure
@@ -258,9 +258,8 @@ const LunchInUbudGuide = ({ homeAPI, settingAPI, footerAPI }) => {
 
               <H2>Why have lunch at Locavore NXT?</H2>
               <P>
-                If you want a quick bite between a temple and a swim, Ubud has
-                plenty of places for that. Come to us when you want lunch to be
-                the thing you remember about the day.
+                Ubud has plenty of places for a quick lunch. Come to us when you
+                want to take your time and make lunch the highlight of your day.
               </P>
               <ul className="list-disc pl-6 mt-5 flex flex-col gap-3 text-[1.0625rem] sm:text-lg leading-relaxed marker:opacity-40">
                 <li>
@@ -291,7 +290,7 @@ const LunchInUbudGuide = ({ homeAPI, settingAPI, footerAPI }) => {
 
               <H2>What do you eat at lunch?</H2>
               <P>
-                You eat The Source 2.0, our current tasting menu. It is built
+                Lunch is The Source 2.0, our current tasting menu. It is built
                 from what grows in the NXT gardens and our Rooftop Food Forest,
                 what our foraging team finds across the island, and what local
                 farmers and foragers bring us from around Indonesia.
@@ -315,8 +314,8 @@ const LunchInUbudGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                 You can add a Creative Beverage Pairing, made with the same
                 local, foraged and fermented ingredients as the food. It comes
                 with alcohol, or in a non-alcoholic (or very low-ABV) version,
-                a good choice if you have plans later in the day. Prefer wine?
-                The Wine Pairing is a curated selection of earth-friendly wines:
+                a good choice if you have plans later in the day. There is also
+                a Wine Pairing, a curated selection of earth-friendly wines:
                 natural, biodynamic, organically grown or sustainably farmed.
                 Our{" "}
                 <InlineLink destination="/nxt/blog/tasting-menu-guide">
@@ -381,7 +380,7 @@ const LunchInUbudGuide = ({ homeAPI, settingAPI, footerAPI }) => {
 
               <H2>How do you plan a day around lunch?</H2>
               <P>
-                Keep the morning light and the afternoon open. Have a small
+                Plan an easy morning and keep the afternoon free. Have a small
                 breakfast, because 14 courses are on their way, and don’t book
                 anything before 17:00 if you take the last seating at 13:30.
               </P>
