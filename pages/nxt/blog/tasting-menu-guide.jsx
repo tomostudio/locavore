@@ -43,7 +43,7 @@ const FAQS = [
   {
     question: "What does the ++ mean at Locavore NXT?",
     answer:
-      "It means tax and service are added on top of the listed price, so IDR 2,250,000++ is not the final figure. You add a credit card to secure the table when you book rather than paying for the menu upfront, and the bill is settled on the night.",
+      "It means tax and service are added on top of the listed price, so IDR 2,400,000++ is not the final figure. You add a credit card to secure the table when you book rather than paying for the menu upfront, and the bill is settled on the night.",
   },
   {
     question: "Can you have the tasting menu at lunch?",
@@ -174,7 +174,7 @@ const TastingMenuGuide = ({ homeAPI, settingAPI, footerAPI }) => {
               </p>
               <P className="text-xl sm:text-2xl leading-snug font-serif">
                 Locavore NXT serves one set tasting menu, called The Source 2.0:
-                14 courses at IDR 2,250,000++ per person. The tasting menu
+                14 courses at IDR 2,400,000++ per person. The tasting menu
                 follows a 6-month research and development cycle, and each new
                 season presents an entirely new set of dishes and Creative
                 Beverage Pairings. There’s no à la carte. Everyone at the table
@@ -199,7 +199,7 @@ const TastingMenuGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                     changes every season on a 6-month cycle.
                   </li>
                   <li>
-                    <strong>Price:</strong> IDR 2,250,000++ per person, plus
+                    <strong>Price:</strong> IDR 2,400,000++ per person, plus
                     optional Creative Beverage Pairings which start at IDR
                     750,000++, with options for alcoholic and non-alcoholic
                     beverages.
@@ -236,7 +236,7 @@ const TastingMenuGuide = ({ homeAPI, settingAPI, footerAPI }) => {
 
               <H2>How much does the Locavore NXT tasting menu cost?</H2>
               <P>
-                The Source 2.0 is IDR 2,250,000++ per person. The Creative
+                The Source 2.0 is IDR 2,400,000++ per person. The Creative
                 Beverage Pairing, made with the same local, foraged and
                 fermented ingredients as the food, is IDR 950,000++ with alcohol
                 or IDR 750,000++ for the non-alcoholic (or very low-ABV)

@@ -224,7 +224,7 @@ const ChristmasNewYearGuide = ({ homeAPI, settingAPI, footerAPI }) => {
                   </li>
                   <li>
                     <strong>The menu:</strong> Locavore NXT serves The Source
-                    2.0 tasting menu at IDR 2,250,000++ per person.
+                    2.0 tasting menu at IDR 2,400,000++ per person.
                   </li>
                   <li>
                     <strong>Stay the night:</strong> the Full NXT Experience
@@ -257,7 +257,7 @@ const ChristmasNewYearGuide = ({ homeAPI, settingAPI, footerAPI }) => {
               <H2>Christmas dinner in Bali: what’s on the menu at Locavore NXT?</H2>
               <P>
                 Our current tasting menu, The Source 2.0, is 14 courses at IDR
-                2,250,000++ per person, with optional Creative Beverage Pairings
+                2,400,000++ per person, with optional Creative Beverage Pairings
                 starting from IDR 750,000++.
               </P>
               <P className="mt-4">

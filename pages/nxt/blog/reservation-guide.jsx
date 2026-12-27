@@ -306,7 +306,7 @@ const ReservationGuide = ({ homeAPI, settingAPI, footerAPI }) => {
               <P>
                 NXT is a set tasting menu, so you pay per person for the full
                 menu rather than à la carte. The current tasting menu is called
-                The Source 2.0, is priced at IDR 2,250,000++ per person, with
+                The Source 2.0, is priced at IDR 2,400,000++ per person, with
                 optional Creative Beverage Pairings at IDR 950,000++ with
                 alcohol, or IDR 750,000++ for the non-alcoholic version. The
                 '++' is tax and service on top.

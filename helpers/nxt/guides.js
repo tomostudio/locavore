@@ -20,7 +20,19 @@ export const NXT_GUIDES = [
     readTime: '4 min',
     thumbnail: '/guides/nxt-aerial.webp',
     published: '2026-12-07',
-    updated: '2026-12-07',
+    updated: '2026-12-28',
+    live: true,
+  },
+  {
+    title: 'Lunch in Ubud at Locavore NXT: What to Expect',
+    description:
+      'All 14 courses by daylight, from Thursday to Saturday: the price, how long it takes, and how to book.',
+    href: '/nxt/blog/lunch-in-ubud-guide',
+    category: 'Food',
+    readTime: '5 min',
+    thumbnail: '/guides/nxt-rice-fields.webp',
+    published: '2026-12-28',
+    updated: '2026-12-28',
     live: true,
   },
   // Sister venue on the NXT blog on purpose: the venues send readers to each
@@ -63,7 +75,7 @@ export const NXT_GUIDES = [
     readTime: '5 min',
     thumbnail: '/guides/nxt-dining-room.webp',
     published: '2026-09-08',
-    updated: '2026-12-07',
+    updated: '2026-12-28',
     live: true,
   },
   {
@@ -75,7 +87,7 @@ export const NXT_GUIDES = [
     readTime: '6 min',
     thumbnail: '/guides/whole-banana-tree.webp',
     published: '2026-09-08',
-    updated: '2026-12-07',
+    updated: '2026-12-28',
     live: true,
   },
   {
